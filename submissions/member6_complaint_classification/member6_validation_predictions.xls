@@ -1,0 +1,1200 @@
+complaint_text,actual_category,predicted_category,correct
+"transaction failed at Zomato counter, amount debited Rs 15000. Need reversal urgently",upi_payment_failed,upi_payment_failed,True
+Can I change my EMI date from 17/10 to month end? salary comes late Already raised ticket 2490017354 but no response.,emi_interest_query,emi_interest_query,True
+Can I change my EMI date from 21/7 to month end? salary comes late Customer care not responding.,emi_interest_query,emi_interest_query,True
+App crashes when I open the passbook section. Using android phone,account_access,account_access,True
+unknown device logged into my account and made 2 transactions. need chargeback,unauthorized_transaction,unauthorized_transaction,True
+refund initiated by merchant on 5/6 but not reflecting in my account customer care not responding.,refund_cashback,refund_cashback,True
+My account was used at 2 am to send money to 6406679364. I was sleeping. Please freeze account,unauthorized_transaction,unauthorized_transaction,True
+KYC verification failing again and again. Aadhaar OTP not coming Customer care not responding.,kyc_issue,kyc_issue,True
+"UPI payment failed but amount deducted, ref no 4574255764. Its been 6 days, still not reversed",upi_payment_failed,upi_payment_failed,True
+"Name mismatch between PAN andA adhaar showing in KYC, how to fix Kindly do the needful.",kyc_issue,kyc_issue,True
+"transaction failed at irctc counter, amount debited rs 5000. need reversal urgently i am a loyal customer for 8 years. also i did not do this transaction of rs 5000. someone hacked my account. block it immediately",upi_payment_failed,unauthorized_transaction,False
+Payment stuck in pending status for 7 days. Rs 199 sent to BigBasket not received by them I am a loyal customer for 7 years.,upi_payment_failed,upi_payment_failed,True
+My CIBIL shows overdue for a lona I already closed. Please send closure update to bureau Worst experience!!,credit_report_dispute,credit_report_dispute,True
+why is my emi amount rs 2100 when the app showed lower at sanction time? explain interest calculation pls help,emi_interest_query,emi_interest_query,True
+my cibil shows overdue for a loan i already closed. please send closure update to bureau i am a loyal customer for 8 years.,credit_report_dispute,credit_report_dispute,True
+Cashback of Rs 15000 promised onS wiggy payment not credited yet Customer care not responding.,refund_cashback,refund_cashback,True
+"UPI PIN reset not working, getting error after entering debit card details",account_access,account_access,True
+mere account se bina bataye rs 9999 transfer ho gaya. fraud hua hai pleas ehelp kindly do the needful.,unauthorized_transaction,unauthorized_transaction,True
+"Name mismtach between PAN and Aadhaar showing in KYC, how to fix",account_access,kyc_issue,False
+Changed my phone and now app not opening my account. SIM binding failed Pls help,account_access,account_access,True
+"UPI PIN reset not working, getting error after entering debit card details Kindly do the needful.",account_access,account_access,True
+Want to know foreclosure charges if I close loan early. Outstanding is Rs 15000 Customer care not responding.,emi_interest_query,emi_interest_query,True
+App crashes when I open the passbook section. Using android phone Kindly do the needful.,account_access,account_access,True
+"Changed my phone and now app not opening my account. SIM binding failed Already raised ticket 6766393285 but no response. Also kyc pending for 5 days, cannot use wallet. documents already uploaded",account_access,account_access,True
+can i change my emi date from 13/7 to month end? salary comes late i am a loyal customer for 6 years.,emi_interest_query,emi_interest_query,True
+"money debited from my account but swiggy says payment failed. txn of rs 199 on 18/10. please refund very disappointed with service. also returned the product to swiggy, refund status shows processed but no money",account_access,refund_cashback,False
+App crashes when I open the passbook section. Using android phone I am a loyal customer for 6 years.,account_access,account_access,True
+Money debitedf rom my account but Milma booth says payment failed. Txn of Rs 1200 on 17/1. Please refund Already raised ticket 3091955766 but no response.,upi_payment_failed,upi_payment_failed,True
+Paisa poyi but payment failed ennu kanikkunnu. Rs 2500. Please refund cheyyu Worst experience!!,upi_payment_failed,upi_payment_failed,True
+"UPI PIN reset not working, getting error after entering debit card details",account_access,account_access,True
+App crashes when I open the passbook section. Using android phone Worst experience!!,account_access,account_access,True
+Want to know foreclosure charges if I close loan early. Outstanding is Rs 5000 Customer care not responding.,emi_interest_query,emi_interest_query,True
+"Your recovery agents are calling my relatives and abusing them. This is harassment, I only missed one EMI Worst experience!!",loan_recovery_harassment,loan_recovery_harassment,True
+"Your recovery agents are calling my relatives and abusing them. This is harassment, I only missed one EMI Customer care not responding.",loan_recovery_harassment,loan_recovery_harassment,True
+paisa poyi but payment failed ennu kanikkunnu. rs 1200. please refund cheyyu i am a loyal customer for 13 years.,upi_payment_failed,upi_payment_failed,True
+My account was used at 6 am to send money to 4291935427. I was sleeping. Please freeze account,unauthorized_transaction,unauthorized_transaction,True
+cashback of rs 15000 promised on swiggy payment not credited yet worst experience!!,refund_cashback,refund_cashback,True
+"UPI PIN reset not working, getting error after entering debit card details Worst experience!! Also loan closed on 16/4 but credit report still shows active. score dropped",account_access,credit_report_dispute,False
+why is my emi amount rs 199 when the app showed lower at sanction time? explain interest calculation i am a loyal customer for 7 years.,emi_interest_query,emi_interest_query,True
+paisa kat gaya lekin payment fail dikha raha hai. Rs 15000 please check,upi_payment_failed,upi_payment_failed,True
+Cashback of Rs 9999 promised on local kirana payment not credited yet Worst experience!!,refund_cashback,refund_cashback,True
+App crashes when I open the passbook section. Using android phone,account_access,account_access,True
+"Got a call from fake customer care, they asked me to scan QR and Rs5 000 gone Customer care not responding. Also processing fee deducted was higher than mentioned in key fact statement",refund_cashback,unauthorized_transaction,False
+Order cancelled on KSEB bill but refund not received after 6 days Very disappointed with service.,refund_cashback,refund_cashback,True
+Paisa poyi but payment failed ennu kanikkunnu. Rs 5000. Please refund cheyyu Customer care not responding.,upi_payment_failed,upi_payment_failed,True
+kyc verification failing again and again. aadhaar otp not coming i am a loyal customer for 9 years.,kyc_issue,kyc_issue,True
+App crashes when I open the passbook section. Using android phone Customer care not responding.,account_access,account_access,True
+Money debited from my account but Swigg ysays payment failed. Txn of Rs 450 on 12/4. Please refund,upi_payment_failed,upi_payment_failed,True
+"Returned the product to BigBasket, refund status shows processed but no money",refund_cashback,refund_cashback,True
+Collection executive is calling my contacts list people. I never gave consent for this. Stop this Customer care not responding.,loan_recovery_harassment,loan_recovery_harassment,True
+refund initiated by merchant on 27/10 but not reflecting in my account owrst experience!!,refund_cashback,refund_cashback,True
+"NOC not received after full repayment, credit score affecetd Very disappointed with service.",credit_report_dispute,credit_report_dispute,True
+Settled status showing in CIBIL instead of closed. I paid full amount,credit_report_dispute,credit_report_dispute,True
+paisa kat gayal ekin payment fail dikha raha hai. Rs 2500 please check,upi_payment_failed,upi_payment_failed,True
+paisa kat gaya lekin payment fail dikha raha hai. rs 5000 please check very disappointed with service.,upi_payment_failed,upi_payment_failed,True
+"paisa poyi but payment failed ennu kanikkunnu. rs 5000. please refund cheyyu customer care not responding. also selfie verification failing, face not matching error. tried 11 times",upi_payment_failed,upi_payment_failed,True
+"Cannot login to app, keeps saying session expired I am a loyal customer for 14 years.",account_access,account_access,True
+"Your recovery agents are calling my relatives and abusing them. This is harassment, I only missed one EMI",loan_recovery_harassment,loan_recovery_harassment,True
+"transaction failed at petrol pump countre, amount debited rs 1200. need reversal urgently also account blocked after 3 wrong pin attempts, how to unblock",upi_payment_failed,upi_payment_failed,True
+"UPI payment failed but amount deducted, ref no 3960708484. Its been 5 days, still not reversed Pls help",upi_payment_failed,upi_payment_failed,True
+Changed my phone and now app not opening my account. SIM binding failed Worst experience!!,account_access,account_access,True
+Received OTP and then Rs 199 debited to unknown UPI id. I never shared OTP. Fraud,unauthorized_transaction,unauthorized_transaction,True
+Cashback of Rs 1200 promised on Myntra payment not credited yet Pls help,refund_cashback,refund_cashback,True
+KYC verification failing again and again. Aadhaar OTP not coming Veryd isappointed with service.,kyc_issue,kyc_issue,True
+kyc verification failing again and again. aadhaar otp not coming pls help,kyc_issue,kyc_issue,True
+"transaction failed at BigBasket counter, amount debited Rs 15000. Need reversal urgently I am a loyal customer for 10 years. Also how many emis remaining? need the repayment schedule for my loan",upi_payment_failed,upi_payment_failed,True
+kyc verification failing again and again. aadhaar otp not coming,kyc_issue,kyc_issue,True
+"Cannot login to app, keeps saying session expired I am a loyal customer for 14 years.",account_access,account_access,True
+"transaction failed at Flipkart counter, amount debited Rs 2500. Need reversal urgently Very disappointed with service.",upi_payment_failed,upi_payment_failed,True
+unknown device logged into my account and made 9 transactions. need chargeback very disappointed with service.,unauthorized_transaction,unauthorized_transaction,True
+Payment stuck in pending status for 11 days. Rs 2500 sent to IRCTC not received by them Please resolve asap.,upi_payment_failed,upi_payment_failed,True
+"selfie verification failing, face not matching error. tried 11 times",kyc_issue,kyc_issue,True
+want to know foreclosure charges if i close loan early. outstanding is rs 49000 pls help,emi_interest_query,emi_interest_query,True
+Order cancelled on Myntra but refund not received after 12 days Very disappointed with service.,refund_cashback,refund_cashback,True
+mere account se bina bataye Rs 199 transfer ho gaya. fraud hua hai please help Very disappointed with service.,unauthorized_transaction,unauthorized_transaction,True
+Can I change my EMI date from 16/9 to month end? salary comes late Also cashback of rs 15000 promised on Amazon payment not credited yet,emi_interest_query,emi_interest_query,True
+changed my phone and now appn ot opening my account. sim binding failed already raised ticket 4054521334 but no response.,account_access,account_access,True
+Payment stuck in pending status for 5 days. Rs 5000 sent to Lulu Mall not received by them I am a loyal customer fo r5 years.,upi_payment_failed,upi_payment_failed,True
+My account was used at midnight to send money to 5119079935. I was sleeping. Please freeze account Please resolve asap.,unauthorized_transaction,unauthorized_transaction,True
+Received OTP and then Rs 2500 debited to unknown UPI id. I never shared OTP. Fraud I am a loyal customer for 12 years.,unauthorized_transaction,unauthorized_transaction,True
+collection executive is calling my contacts list people. i never gave consent for this. stop this please resolve asap.,loan_recovery_harassment,loan_recovery_harassment,True
+My PAN details are correct but app shows KYC rejected. Please verify manually Please resolve asap.,kyc_issue,kyc_issue,True
+"Account blocked after 14 wrong PIN attempts, how to unblock Also transaction failde at Amazon counter, amount debited rs 2500. need reversal urgently",account_access,account_access,True
+"transaction failed at Milma booth counter, amount debited Rs 199. Need reversal urgently Kindly do the needful.",unauthorized_transaction,upi_payment_failed,False
+Getting threatening calls from collection team at 2 am. They said they will post my photo online Please resolve asap.,loan_recovery_harassment,loan_recovery_harassment,True
+unknown device logged into my account and made 3 transactions. need chargeback kindly do the needful.,unauthorized_transaction,unauthorized_transaction,True
+"KYC pending for 6 days, cannot use wallet. Documents already uploaded Kindly do the needful.",kyc_issue,kyc_issue,True
+"paisa poyi but payment failed ennu kanikkunnu. rs 199. please refund cheyyu please resolve asap. also cannot login to app, keeps saying session expired",upi_payment_failed,upi_payment_failed,True
+"UPI payment failed but amount deducted, ref no 3401881986. Its been 8 days, still not reversed",upi_payment_failed,upi_payment_failed,True
+Order cancelled on Swiggy but refund not received after 2 days,refund_cashback,refund_cashback,True
+received otp and then rs 49000 debited to unknown upi id. i never shared otp. fraud already raised ticket 8711723581 but no response.,unauthorized_transaction,unauthorized_transaction,True
+Cashback of Rs 199 promised on Amazon payment not credited yet Very disappointed with service.,refund_cashback,refund_cashback,True
+"kyc pending for 12 days, cannot use wallet. documents already uploaded worst experience!!",kyc_issue,kyc_issue,True
+Cashback of Rs 9999 promised on Swiggy payment not credited yet Kindly do the needful.,refund_cashback,refund_cashback,True
+Payment stuck in pending status for 6 days. Rs 49000 sent to Amazon not received by them Customer care not responding.,upi_payment_failed,upi_payment_failed,True
+How many EMIs remaining? Need the repayment schedule for my loan Customer care not responding.,emi_interest_query,emi_interest_query,True
+Money debtied from my account but Flipkart says payment failed. Txn of Rs 49000 on 25/3. Please refund Very disappointed with service. Also want to know foreclosure charges if i close loan early. outstanding is rs 49000,upi_payment_failed,emi_interest_query,False
+Howm any EMIs remaining? Need the repayment schedule for my loan I am a loyal customer for 7 years.,emi_interest_query,emi_interest_query,True
+Order cancellde on petrol pump but refund not received after 12 days,refund_cashback,refund_cashback,True
+"loan wale log baar baar call karke dhamki de rahe hain, family ko bhi call kiya",loan_recovery_harassment,loan_recovery_harassment,True
+"kyc verification failing again and again. aadhaar otp not coming i am a loyal customer for 12 years. also noc not received after full repayment, credit score affected",kyc_issue,kyc_issue,True
+Money debited from my account but Zomato says payment failed. Txn of Rs 2500 on 6/10. Please refund Very disappointed with service.,upi_payment_failed,upi_payment_failed,True
+Paisa poyi but payment failed ennu kanikkunnu. Rs 2500. Please refund cheyyu Pls help,upi_payment_failed,upi_payment_failed,True
+"Got a call from fake customer care, they asked me to scan QR and Rs 199 gone Please resolve asap.",unauthorized_transaction,unauthorized_transaction,True
+"Got a call from fake customer care, they asked me to scan QR and Rs 1200 gone Kindly do the needful.",unauthorized_transaction,unauthorized_transaction,True
+"Your recovery agents are calling my relatives and abusing them. This is harassment, I only missed one EMI Pls help",loan_recovery_harassment,loan_recovery_harassment,True
+Collection executive is calling my contacts list people. I never gave consent for this. Stop this Very disappointed with service.,loan_recovery_harassment,loan_recovery_harassment,True
+Getting threatening calls from collection team at 6 am. They said they will post my photo online Worst experience!!,loan_recovery_harassment,loan_recovery_harassment,True
+loan closed on 23/4 but credit report still shows active. score drpoped,credit_report_dispute,credit_report_dispute,True
+paisa kat gaya lekin payment fail dikha raha hai. Rs 5000 please check Pls help,upi_payment_failed,upi_payment_failed,True
+app crashes when i open the passbook section. using android phone kindly do the needful.,account_access,account_access,True
+paisa poyi but payment failed ennu kanikkunnu. rs 2500. please refund cheyyu pls help,upi_payment_failed,upi_payment_failed,True
+Can I change my EIM date from 11/3 to month end? salary comes late Very disappointed with service.,emi_interest_query,emi_interest_query,True
+Want to know foreclosure charges if I close loan early. Outstanding is Rs 49000 Pls help,emi_interest_query,emi_interest_query,True
+Processing fee deducted was higher than mentioned in key fact statement Already raised ticket 7771127963 but no response.,emi_interest_query,emi_interest_query,True
+paisa kat gaya lekin payment fail dikha raha hai. rs 450 please check kindly do the needful.,upi_payment_failed,upi_payment_failed,True
+Payment stuck in pending status for 4 days. Rs 15000 sent to petrol pump not received by them,upi_payment_failed,upi_payment_failed,True
+"recovery agent came to my office and shouted in front of colleagues. emi was only 2 days late also account blocked after 2 wrong pin attempts, how to unblock",loan_recovery_harassment,loan_recovery_harassment,True
+Processing fee deducted was higher than mentioned in key fact statement I am a loyal customer for 10 years.,emi_interest_query,emi_interest_query,True
+"Wrong DPD reported to credit bureau, I paid EMI on time. Correct it Pls help",credit_report_dispute,credit_report_dispute,True
+agents are using abusive language over phone for pending emi fo rs 9999. will complain to rbi,loan_recovery_harassment,loan_recovery_harassment,True
+"UPI PIN reset not working, getting erro rafter entering debit card details",account_access,account_access,True
+paisa kat gaya lekin payment fail dikha raha hai. Rs 5000 please check Kindly do the needful. Also settled status showing in cibil instead of closed. i paid full amount,upi_payment_failed,credit_report_dispute,False
+How many EMIs remaining? Need the repayment schedule for my loan Kindly do the needful.,emi_interest_query,emi_interest_query,True
+"Video KYC call got disconnected 2 times, account still not activated Pls help Also paisa kat gaya lekin payment fail dikha raha hai. rs 450 please check",kyc_issue,kyc_issue,True
+Interest rate charged is different from what was told. Please share loan tsatement Please resolve asap.,emi_interest_query,emi_interest_query,True
+Payment stuck in pending status for 7 days. Rs 2500 sent to Zomato not received by them Customer care not responding.,upi_payment_failed,upi_payment_failed,True
+Refund initiated by merchant on 13/11 but not reflecting in my account,refund_cashback,refund_cashback,True
+App crashes when I open the passbook section. Using android phone,account_access,account_access,True
+"Mobile number changed, need to update in account but app does not allow Please resolve asap.",account_access,account_access,True
+"selfie verification failing, face not matching error. tried 12 times Please resolve asap.",kyc_issue,kyc_issue,True
+Scratch card reward not credited to wallet. offer said Rs 15000 cashback Kindly do the needful. Also loan closed on 8/10 but credit report still shows active. score dropped,refund_cashback,refund_cashback,True
+Money debited from my account but Swiggy says payment failed. Txn of Rs 2500 on 22/11. Please refund,upi_payment_failed,upi_payment_failed,True
+Money debited from my account but Zomato says payment failed. Txn of Rs 5000 on 9/9. Please refund Kindly do the needful.,upi_payment_failed,upi_payment_failed,True
+Processing fee deducted was higher than mentioned in key fact statement Kindly do the needful.,emi_interest_query,emi_interest_query,True
+Unknown device logged into my account and made 13 transactions. Need chargeback Pelase resolve asap.,unauthorized_transaction,unauthorized_transaction,True
+unknown device logged into my account and made 7 transactions. need chargeback kindly do the needful.,account_access,unauthorized_transaction,False
+Refund initiated by merchant on 1/1 but not reflecting in my account Already raised ticket 3352689191 but no response.,refund_cashback,refund_cashback,True
+"KYC pending for 11 days, cannot use wallet. Documents already uploaded Please resolve asap.",kyc_issue,kyc_issue,True
+Payment stuck in pending status for 4 days. Rs 1200 sent to Amazon not received by them Pls help,upi_payment_failed,upi_payment_failed,True
+Scratch card reward not credited to wallet. offer said Rs 9999 cashback Already raised ticket 3140619098 but no response. Also paisa poyi but payment failed ennu kanikkunnu. rs 9999. please refund cheyyu,refund_cashback,refund_cashback,True
+paisa kat gaya lekin payment fail dikha raha hai. Rs 49000 please check I am a loyal customer for 13 years.,upi_payment_failed,upi_payment_failed,True
+Processing fee deducted was higher than mentioned in key fact statement,emi_interest_query,emi_interest_query,True
+Processing fee deducted was higher than mentioned in key fact statement Kindly do the needful.,emi_interest_query,emi_interest_query,True
+paisa poyi but payment failed ennu kanikkunnu. rs 5000. please refund cheyyu kindly do the needful.,upi_payment_failed,upi_payment_failed,True
+cashback kab aayega? 7 din ho gaye Very disappointed with service.,refund_cashback,refund_cashback,True
+my account was used at lunch time to send money to 6529011593. i was sleeping. please freeze account i am a loyal customer for 5 years.,unauthorized_transaction,unauthorized_transaction,True
+"upi pin reset not working, getting error after entering debit card details",account_access,account_access,True
+"Your recovery agents are calling my relatives and abusing them. This is harassment, I only missed one EMI Already raised ticket 3175941715 but no response.",loan_recovery_harassment,loan_recovery_harassment,True
+"NOC not received after full repayment, credit score affected Please resolve asap.",credit_report_dispute,credit_report_dispute,True
+"selfie verification failing, face not matching error. tried 4 times",kyc_issue,kyc_issue,True
+interest rate charged is different from what was told. please share loan statement customer care not responding.,emi_interest_query,emi_interest_query,True
+Getting threatening calls from collection team at midnight. They said they will post my photo online Please resolve asap.,loan_recovery_harassment,loan_recovery_harassment,True
+Received OTP and then Rs 9999 debited to unknown UPI id. I never shared OTP. Fraud Please resolve asap.,unauthorized_transaction,unauthorized_transaction,True
+Changed my phone and now app not opening my account. SIM binding failed Vrey disappointed with service.,account_access,account_access,True
+"Account blocked after 2 wrong PIN attempts, how to unblock Pls help",account_access,account_access,True
+kyc evrification failing again and again. aadhaar otp not coming pls help,kyc_issue,kyc_issue,True
+Loan closed on 25/11 but credit report still shows active. Score dropped,credit_report_dispute,credit_report_dispute,True
+Money debited from my account but Swiggy says payment failed. Txn of Rs 15000 on 26/7. Please refund Customer care not responding.,upi_payment_failed,upi_payment_failed,True
+My account was used at 11 pm to send money to 8675420284. I was sleeping. Please freeze account,unauthorized_transaction,unauthorized_transaction,True
+settled status showing in cibil instead of closed. i paid full amount,credit_report_dispute,credit_report_dispute,True
+Received OTP and then Rs 2500 debited to unknown UPI id. I never hsared OTP. Fraud Pls help,unauthorized_transaction,unauthorized_transaction,True
+Changed my phone and now app not opening my account. SIM binding failed Very disappointed with service.,account_access,account_access,True
+paisa kat gaya lekin payment fail dikha raha hai. Rs 15000 please check Please resolve asap. Also unknown device logged into my account and made 2 transactions. need chargeback,upi_payment_failed,unauthorized_transaction,False
+cashback of rs 2500 promised on myntra payment not credited yet worst experience!!,refund_cashback,refund_cashback,True
+Interest rate charged is different from what was told. Please share loan statement Very disappointed with service.,emi_interest_query,emi_interest_query,True
+KYC verification failing again and again. Aadhaar OTP not coming I am a loyal customer for 11 years.,kyc_issue,kyc_issue,True
+"transaction failed at Amazon counter, amount debited Rs 450. Need reversal urgently Customer care not responding.",upi_payment_failed,upi_payment_failed,True
+Money debited from my account but Amazon says payment failed. Txn of Rs 49000 on 3/2. Please refund Customer care not responding.,upi_payment_failed,upi_payment_failed,True
+"acconut blocked after 7 wrong pin attempts, how to unblock kindly do the needful.",account_access,account_access,True
+mere account se bina bataye Rs 199 transfer ho gaya. fraud hua hai please help Pls help,unauthorized_transaction,unauthorized_transaction,True
+"UPI payment failed but amount deducted, ref no 5807918325. Its been 2 days, still not reversed Pls help",upi_payment_failed,upi_payment_failed,True
+app crashes when i open the passbook section. using android phone customer care not responding.,account_access,account_access,True
+Loan closed on 8/11 but credit report still shows active. Score dropped I am a loyal customer for 10 years.,unauthorized_transaction,credit_report_dispute,False
+"UPI PIN reset not working, getting error after entering debit card details Worst experience!!",account_access,account_access,True
+Money debited from my account but Amazon says payment failed. Txn of Rs 49000 on 7/1. Please refund,upi_payment_failed,upi_payment_failed,True
+Paisa poyi bu tpayment failed ennu kanikkunnu. Rs 49000. Please refund cheyyu,upi_payment_failed,upi_payment_failed,True
+processing fee deducted was higher tha nmentioned in key fact statement customer care not responding.,emi_interest_query,emi_interest_query,True
+Paisa poyi but payment failed ennu kanikkunnu. Rs 5000. Please refund cheyyu,upi_payment_failed,upi_payment_failed,True
+"your recovery agents are calling my relatives and abusing them. this is harassment, i only missed one emi pls help",loan_recovery_harassment,loan_recovery_harassment,True
+"Cannot login to app, keeps saying session expired",account_access,account_access,True
+collection executive is calling my contacts list people. i never gave consent for this. stop this customer care not responding.,loan_recovery_harassment,loan_recovery_harassment,True
+payment stuck in pending status for 8 days. rs 1200 sent to bigbasket not received by them already raised ticket 5726775930 but no response.,upi_payment_failed,upi_payment_failed,True
+My account was used at 6 am to send money to 8136160525. I was sleeping. Please freeze account Already raised ticket 8136160525 but no response.,unauthorized_transaction,unauthorized_transaction,True
+Processing fee deducted was higher than mentioned in key fact statement Please resolve asap.,emi_interest_query,emi_interest_query,True
+i did not do this transaction of rs 9999. someone hacked my account. block it immediately please resolve asap.,unauthorized_transaction,unauthorized_transaction,True
+Order cancelled on Lulu Mall but refund not recieved after 7 days Very disappointed with service.,emi_interest_query,refund_cashback,False
+"kyc pending for 14 days, cannot use wallet. documents already uploaded already raised ticket 7204332693 but no response.",kyc_issue,kyc_issue,True
+Why is my EMI amount Rs 49000 when the app showed lower at sanction time? Explain interest calculation Pls help,emi_interest_query,emi_interest_query,True
+"Returned the product to KSEB bill, refund status shows processed but no money I am a loyal customer for 11 years.",refund_cashback,refund_cashback,True
+loan closed on 9/9 but credit report still shows active. score dropped kindly do the needful.,credit_report_dispute,credit_report_dispute,True
+"Cannot login to app, keeps saying session expired I am a loyal customer for 14 years.",account_access,account_access,True
+Can I change my EMI date from 15/10 to month end? salary comes late Customer care not responding.,emi_interest_query,emi_interest_query,True
+"UPI payment failed but amount deducted, ref no 1537586731. Its been 8 days, still not reversed",upi_payment_failed,upi_payment_failed,True
+"Mobile number changed, need to update in account but app does not allow Very disapopinted with service.",account_access,account_access,True
+"Got a call from fake customer care, they asked me to scan RQ and Rs 5000 gone Worst experience!! Also noc not received after full repayment, credit score affected",unauthorized_transaction,unauthorized_transaction,True
+"Recovery agent came to my office and shotued in front of colleagues. EMI was only 11 days late Very disappointed with service. Also wrong dpd reported to credit bureau, i paid emi on time. correct it",loan_recovery_harassment,credit_report_dispute,False
+"loan wale log baar baar call karke dhamki de rahe hain, family ko bhi call kiya",loan_recovery_harassment,loan_recovery_harassment,True
+Money debited from my account but Swiggy says payment failed. Txn of Rs 9999 on 12/2. Please refund I am a loyal customer for 7 years.,upi_payment_failed,upi_payment_failed,True
+"UPI PIN reset not working, getting error after entering debit card details",account_access,account_access,True
+money debited from my account but irctc says payment failed. txn of rs 199 on 15/2. please refund,upi_payment_failed,upi_payment_failed,True
+cashback kab aayega? 11d in ho gaye,refund_cashback,refund_cashback,True
+settled status showing in cibil instead o fclosed. i paid full amount please resolve asap.,credit_report_dispute,credit_report_dispute,True
+"Video KYC call got disconnected 6 times, account still not activated Please resolve asap.",kyc_issue,kyc_issue,True
+Why is my EMI amount Rs 2500 when the app showed lower at sanction time? Explain interest calculation,emi_interest_query,emi_interest_query,True
+"account blocked after 10 wrong pin attempts, how to unblock already raiesd ticket 4454761389 but no response.",account_access,account_access,True
+Paisa poyi but payment failed ennu kanikkunnu. Rs 9999. Please refund cheyyu Customer care not responding.,upi_payment_failed,upi_payment_failed,True
+"transaction failed at Flipkart counter, amount debited Rs 1200. Need reversal urgently Already raised ticket 6691895322 but no response.",upi_payment_failed,upi_payment_failed,True
+"selfie verification failing, face not matching error. tried 13 times Very disappointed with service. Also cashback kab aayega? 13 din ho gaye",kyc_issue,kyc_issue,True
+paisa kat gaya lekin payment fail dikha raha hai. Rs 450 please check I am a loyal customer for 5 years.,upi_payment_failed,upi_payment_failed,True
+loan closed on 8/7 but credit report still shows active. score dropped,credit_report_dispute,credit_report_dispute,True
+"got a call from fake customer care, they asked me to scan qr and rs 49000 gone pls help",unauthorized_transaction,unauthorized_transaction,True
+Payment stuck in pending status for 5 days. Rs 49000 sent to Milma booth not received by them Very disappointed with service.,upi_payment_failed,upi_payment_failed,True
+My PAN details are correct but app shows KYC rejected. Please verify manually,kyc_issue,kyc_issue,True
+Want to know foreclosure charges if I close loan early. Outstanding is Rs 15000 Customer care not responding.,emi_interest_query,emi_interest_query,True
+scratch card reward not credited to wallet. offer said rs 5000 cashback,refund_cashback,refund_cashback,True
+cashback of rs 5000 promised on bigbasket payment not credited yet kindly do the needful.,refund_cashback,refund_cashback,True
+Why is my EMI amount Rs 1200 when the app showed lower at sanction time? Explain interest calculation Customer care not responding.,emi_interest_query,emi_interest_query,True
+"Cannot login to app, keeps saying session expired Customer care not responding.",account_access,account_access,True
+My PAN details are correct but app shows KYC rejected. Please verify manually,kyc_issue,kyc_issue,True
+Scratch card reward not credited to wallet. offer said Rs 5000 cashback Please resolve asap.,refund_cashback,refund_cashback,True
+Want to know foreclosure charges if I close loan early. Outstanding is Rs 1200 I am a loyal customer for 11 years.,emi_interest_query,emi_interest_query,True
+My PAN details are correct but app shows KYC rejected. Please verify manually I am a loyal customer for 2 years.,kyc_issue,kyc_issue,True
+KYC verification failing again and again. Aadhaar OTP not coming Kindly do the needful.,kyc_issue,kyc_issue,True
+"selfie verification failing, face not matching error. tried 11 times Kindly do the needful.",kyc_issue,kyc_issue,True
+"KYC pending fro 11 days, cannot use wallet. Documents already uploaded",kyc_issue,kyc_issue,True
+Can I change my EMI date from 24/8 to month end? salary comes late,emi_interest_query,emi_interest_query,True
+"loan wale log baar baar call karke dhamki de rahe hain, family ko bhi call kiya kindly do the needful.",loan_recovery_harassment,loan_recovery_harassment,True
+"name mismatch between pan and aadhaar showing in kyc, how to fix",kyc_issue,kyc_issue,True
+Received OTP and then Rs 1200 debited to unknown UPI id. I never shared OTP. Fraud Already raised ticket 3907306800 but no response.,unauthorized_transaction,unauthorized_transaction,True
+Paisa poyi but payment failed ennu kanikkunnu. Rs 450. Please refund cheyyu Worst experience!!,upi_payment_failed,upi_payment_failed,True
+"Mobile number changed, need to update in account but app does not allow",account_access,account_access,True
+"Mobile number changed, need to update in account but app does not allow Customer car enot responding.",account_access,account_access,True
+Can I change my EMI date from 27/10 to month end? salary comes late Very disappointed with service.,account_access,emi_interest_query,False
+My PAN details are correct but app shows KYC rejected. Please verify manually Please resolve asap.,kyc_issue,kyc_issue,True
+Can I change my EMI date from 5/11 to month end? salary comes late,emi_interest_query,emi_interest_query,True
+changed my phone and now app not opening my account. sim binding failed,account_access,account_access,True
+Why is my EMI amount Rs 450 when the app showed lower at sanction time? Explain interest calculation Very disappointed with service.,emi_interest_query,emi_interest_query,True
+paisa kat gaya lekin payment fail dikha raha hai. rs 1200 please check,upi_payment_failed,upi_payment_failed,True
+money debited from my account but irctc says payment failed. txn of rs 199 on 10/2. please refund pls help,upi_payment_failed,upi_payment_failed,True
+"Your recovery agents are calling my relatives and abusing them. This is harassment, I only missed one EMI Worst experience!!",loan_recovery_harassment,loan_recovery_harassment,True
+can i change my emi date from 15/4 to month end? salary comes late,emi_interest_query,emi_interest_query,True
+Want to know foreclosure charges if I close loan early. Outstanding is Rs 450 Very disappointed with service.,emi_interest_query,emi_interest_query,True
+"selfie verification failing, face not matching error. tried 8 times Very disappointed with service.",kyc_issue,kyc_issue,True
+"mobile number changed, need to update in account but app does not allow worst experience!!",account_access,account_access,True
+"Returned the product to Swiggy, refund status shows processed but no money Worst experience!! Also i did not do this transaction of rs 199. someone hacked my account. block it immediately",refund_cashback,refund_cashback,True
+Paisa poyi but payment failed ennu kanikkunnu. Rs 2500. Please refund cheyyu Pls help Also refund initiated by merchant on 6/1 but not reflecting in my account,upi_payment_failed,upi_payment_failed,True
+"mobile number changed, need to update in account but app does not allow worst experience!! also my account was used at 2 am to send money to 6652968172. i was sleeping. please freeze account",account_access,unauthorized_transaction,False
+getting threatening calls from collection team at midnight. they said they will post my photo online customer care not responding.,loan_recovery_harassment,loan_recovery_harassment,True
+Bureau shows a loanI  never took from your company. Identity misuse? Please resolve asap.,credit_report_dispute,credit_report_dispute,True
+collection executive is calling my contacts list people. i never gave consent for this. stop this very disappointed with service.,loan_recovery_harassment,loan_recovery_harassment,True
+Bureau shows a loan I never took from your company. Identity misuse? Pls help,credit_report_dispute,credit_report_dispute,True
+"transaction failed at Zomato counter, amount debited Rs 199. Need reversal urgently",upi_payment_failed,upi_payment_failed,True
+Want to know foreclosure charges if I close loan early. Outstanding is Rs 2500,emi_interest_query,emi_interest_query,True
+"Returned the product to petrol pump, refund status shows processed but no money",refund_cashback,refund_cashback,True
+money debited from my account but milma booth says payment failed. txn of rs 2500 on 17/2. please refund worst experience!!,upi_payment_failed,upi_payment_failed,True
+Scratch card reward not credited to wallet. offer said Rs 5000 cashback Customer care not responding.,refund_cashback,refund_cashback,True
+Agents are using abusive language over phone for pending EMI of Rs 15000. Will complain to RBI Already raised ticket 6481923291 but no response.,loan_recovery_harassment,loan_recovery_harassment,True
+Money debited from my account but Milma booth says payment failed. Txn of Rs 2500 on 19/11. Please refund,upi_payment_failed,upi_payment_failed,True
+want to know foreclosure charges if i close loan early. outstanding is rs 5000,emi_interest_query,emi_interest_query,True
+paisa poyi but payment failed ennu kanikkunnu. rs 2500. please refund cheyyu,upi_payment_failed,upi_payment_failed,True
+Payment stuck in pending status for 6 days. Rs 15000 sent to BigBasket not received by them Worst experience!!,upi_payment_failed,upi_payment_failed,True
+paisa kat gaya lekin payment fail dikha raha hai. Rs 1200 please check,upi_payment_failed,upi_payment_failed,True
+Received OTP and then Rs 450 debited to unknown UPI id. I never shared OTP. Fraud,unauthorized_transaction,unauthorized_transaction,True
+Money debited from my account but KSEB bill says payment failed. Txn of Rs 199 on 21/11. Please refund I am a loyal customer for 8 years.,upi_payment_failed,upi_payment_failed,True
+"Mobile number changed, need to updat ein account but app does not allow Pls help",account_access,account_access,True
+"selfie verification failing, face not matching error. tried 10 times",kyc_issue,kyc_issue,True
+"KYC pending for 12 days, cannot use wallet. Documents already uploaded I am a loyal customer for 12 years.",refund_cashback,kyc_issue,False
+"Video KYC call got disconnected 12 times, account still not activated I am a loyal customer for 12 years.",kyc_issue,kyc_issue,True
+"UPI PIN reset not working, getting error after entering debit card details Please resolve asap.",account_access,account_access,True
+"selfie verification failing, face not matching error. tried 13 times Very disappointed with service.",kyc_issue,kyc_issue,True
+Collection executive is calling my contacts list people. I never gave consent for this. Stop this Please resolve asap.,loan_recovery_harassment,loan_recovery_harassment,True
+KYC verification failing again and again. Aadhaar OTP not coming,kyc_issue,kyc_issue,True
+"loan wale log baar baar call karke dhamki de rahe hain, family ko bhi call kiya Already raised ticket 7116141822 but no response.",loan_recovery_harassment,loan_recovery_harassment,True
+Interest rate charged is different from what was told. Please share loan statement I am a loyal customer for 2 years.,emi_interest_query,emi_interest_query,True
+recovery agent came to my office and shouted in front of colleagues. emi was only 6 days late very disappointed with service.,loan_recovery_harassment,loan_recovery_harassment,True
+"Your recovery agents are calling my relatives and abusing them. This is harassment, I only missed one EMI Worst experience!!",loan_recovery_harassment,loan_recovery_harassment,True
+Paisa poyi but payment failed ennu kanikkunnu. Rs 199. Please refund cheyyu Already raised ticket 4013545434 but no response.,upi_payment_failed,upi_payment_failed,True
+refund initiated by merchant on 3/11 but not reflecting in my account customer care not responding.,refund_cashback,refund_cashback,True
+refund initiated by merchant on 15/10 but not reflecting in my account kindly do the needful.,refund_cashback,refund_cashback,True
+Scratch card reward not credited to wallet. offer said Rs 2500 cashback Pls help,refund_cashback,refund_cashback,True
+paisa kat gaya lekin payment fial dikha raha hai. rs 49000 please check please resolve asap.,upi_payment_failed,upi_payment_failed,True
+can i change my emi date from 12/10 to month end? salary comes late pls help,emi_interest_query,emi_interest_query,True
+"transaction failed at milma booth counter, amount debited rs 49000. need reversal urgently i am a loyal customer for 14 years.",upi_payment_failed,upi_payment_failed,True
+"Name mismatch between PAN and Aadhaar showing in KYC, how to fix Please resolve asap.",kyc_issue,kyc_issue,True
+Why is my EMI amount Rs 199 when the ap pshowed lower at sanction time? Explain interest calculation,emi_interest_query,emi_interest_query,True
+Order cancelled on IRCTC but refund not received after 7 days Customer care not responding.,refund_cashback,refund_cashback,True
+"Video KYC call got disconnected 7 times, account still not activated Customer care not responding.",kyc_issue,kyc_issue,True
+"Wrong DPD reported to credit bureau, I paid EMI on time. Correct it Customer care not responding.",credit_report_dispute,credit_report_dispute,True
+"kyc pending for 14 days, cannot use wallet. documents already uploaded veryd isappointed with service. also refund initiated by merchant on 4/11 but not reflecting in my account",kyc_issue,refund_cashback,False
+my account was used at 2 am to send money to 4024625862. i was sleeping. please freeze account very disappointed with service.,unauthorized_transaction,unauthorized_transaction,True
+"Video KYC call got disconnected 4 times, account still not activated",kyc_issue,kyc_issue,True
+App crashes when I open the passbook section. Using android phone Very disappointed with service.,account_access,account_access,True
+paisa kat gaya lekin payment fail dikha raha ha.i rs 9999 please check,upi_payment_failed,upi_payment_failed,True
+I did not do this transaction of Rs 49000. Someone hacked my account. Block it immediately Kindly do the needful.,unauthorized_transaction,unauthorized_transaction,True
+Getting threatening calls from collection team at 11 pm. They said they will post my photo online I am a loyal customer for 11 years.,loan_recovery_harassment,loan_recovery_harassment,True
+"Cannot login to app, keeps saying session expired Very disappointed with service. Also settled status showing in cibil instead of closed. i paid full amount",account_access,credit_report_dispute,False
+"upi pin reset not working, getting error after entering debit card details worst experience!!",account_access,account_access,True
+"Account blocked after 9 wrong PIN attempts, how to unblock Kindly do the needful.",account_access,account_access,True
+Payment stuck in pending sttaus for 3 days. Rs 1200 sent to IRCTC not received by them Please resolve asap.,upi_payment_failed,upi_payment_failed,True
+how many emis remaining? need the repayment schedule for my loan very disappointed with service.,emi_interest_query,emi_interest_query,True
+agents are using abusive language over phone for pending emi of rs 15000. will complain to rbi kindly do the needful.,loan_recovery_harassment,loan_recovery_harassment,True
+Why is my EMI amount Rs 2500 when the app showed lower at sanction time? Explain interest calculation Very disappointed with service.,emi_interest_query,emi_interest_query,True
+Payment stuck in pending status for 4 days. Rs 1200 sent to Zomato not received by them Customer care not responding.,upi_payment_failed,upi_payment_failed,True
+mere account se bina bataye Rs 15000 transfer ho gaya. fraud hua hai please help,unauthorized_transaction,unauthorized_transaction,True
+My PAN details are correct but app shows KYC rejected. Please verify manually,kyc_issue,kyc_issue,True
+"transaction failed at Milmab ooth counter, amount debited Rs 2500. Need reversal urgently",emi_interest_query,upi_payment_failed,False
+"transaction failed at Milma booth counter, amount debited Rs 450. Need reversal urgently Already raised ticket 2949501275 but no response.",unauthorized_transaction,upi_payment_failed,False
+unknown device logged into my account and made 14 transactions. need chargeback,unauthorized_transaction,unauthorized_transaction,True
+i did not do this transaction of rs 199. someone hacked my account. block it immediately,unauthorized_transaction,unauthorized_transaction,True
+paisa kat gaya lekin payment fail dikha raha hai. Rs 1200 please check Please resolve asap.,upi_payment_failed,upi_payment_failed,True
+Paisa poyi but payment failed ennu kanikkunnu. Rs 450. Please refund cheyyu I am a loyal customer for 12 years.,upi_payment_failed,upi_payment_failed,True
+paisa kat gaya lekin payment fail dikha raha hai. rs 9999 please check customer care not responding.,upi_payment_failed,upi_payment_failed,True
+Getting threatening calls from collection team at 11 pm. They said they will post my photo online,loan_recovery_harassment,loan_recovery_harassment,True
+"selfie verification failing, face not matching error. tried 2 times Very disappointed with service.",kyc_issue,kyc_issue,True
+"Returned the product to KSEB bill, refund status shows processed but no money Worst experience!!",refund_cashback,refund_cashback,True
+"Account blocked after 10 wrong PIN attempts, how to unblock",emi_interest_query,account_access,False
+Payment stuck in pending status for 2 days. Rs 450 sent to Milma booth not received by them Very disappointed with service.,upi_payment_failed,upi_payment_failed,True
+Agents are using abusive language over phone for pending EMI of Rs 15000. Will complain to RBI,loan_recovery_harassment,loan_recovery_harassment,True
+Money debited from my account but BigBasket says payment failed. Txn of Rs 199 on 15/2. Please refund Customer care not responding.,upi_payment_failed,upi_payment_failed,True
+"transaction failed at Flipkart counter, amount debited Rs 5000. Need reversal urgently",upi_payment_failed,upi_payment_failed,True
+processing fee deducted was higher than mentioned in key fact statement already raised ticket 7682013462 but no response.,emi_interest_query,emi_interest_query,True
+"transaction failed at swiggy counter, amount debited rs 5000. need reversal urgently i am a loyal customer for 14 years.",upi_payment_failed,upi_payment_failed,True
+"My account was used at 6 am to send money to 5778611338. I was sleeping. Please freeze account Kindly do the needful. Also upi pin reset not working, getting error after entering debit card details",unauthorized_transaction,account_access,False
+order cancelled on swiggy but refund not received after 9 days please resolve asap.,refund_cashback,refund_cashback,True
+Interest rate charged is different from what was told. Please share loan statement Already raised ticket 6438482896 but no response.,emi_interest_query,emi_interest_query,True
+loan closed on 19/2 but credit report still shows active. score dropped,credit_report_dispute,credit_report_dispute,True
+App crashes when I open the passbook section. Using android phone,account_access,account_access,True
+my account was used at2  am to send money to 5996367728. i was sleeping. please freeze account,unauthorized_transaction,unauthorized_transaction,True
+"UPI payment failed but amount deducted, ref no 3974405367. Ist been 10 days, still not reversed Kindly do the needful.",upi_payment_failed,upi_payment_failed,True
+app crashes when i open the passbook section. using android phone also getting threatening calls from collection team at midnight. they said they will post my photo online,account_access,loan_recovery_harassment,False
+Scratch card reward not credited to wallet. offer said Rs 49000 cashback,refund_cashback,refund_cashback,True
+paisa kat gaya lekin payment fail dikha raha hai. rs 5000 please check customer care not responding.,upi_payment_failed,upi_payment_failed,True
+"Video KYC call got disconnected 11 times, account still not activate dCustomer care not responding.",kyc_issue,kyc_issue,True
+How many EMIs remaining? Need the repayment schedule for my loan,emi_interest_query,emi_interest_query,True
+paisa kat gaya lekin payment fail dikha rah ahai. Rs 15000 please check Please resolve asap.,upi_payment_failed,upi_payment_failed,True
+kyc verification failing again and again. aadhaar otp not coming worst experience!!,kyc_issue,kyc_issue,True
+KYC verification failing again and again. Aadhaar OTP not coming Very disappointed with service.,kyc_issue,kyc_issue,True
+"account blocked after 12 wrong pin attempts, how to unblock pls help",account_access,account_access,True
+Why is my EMI amount Rs 5000 when the app showed lower at sanction time? Explain interest calculation Very disappointed with service.,emi_interest_query,emi_interest_query,True
+bureau shows a loan i never took from your company. identity misuse?,credit_report_dispute,credit_report_dispute,True
+App crashes when I open the passbook section. Using android phone Pls help,account_access,account_access,True
+"Mobile number changed, need to update in account but app does not allow Already raised ticket 6821858325 but no response.",account_access,account_access,True
+paisa kat gaya lekin payment fail dikha raha hai. Rs 450 please check I am a loyal customer for 10y ears.,upi_payment_failed,upi_payment_failed,True
+app crashes when i ope nthe passbook section. using android phone already raised ticket 1059287235 but no response.,account_access,account_access,True
+order cancelled on kseb bill but refund not received after 6 days pls help,refund_cashback,refund_cashback,True
+Changed my phone and now app not opening my account. SIM binding failed Very disappointed with service.,account_access,account_access,True
+money debited from my account but petrol pump says payment failed. txn of rs 15000 on 20/3. please refund i am a loyal customer for 2 years.,upi_payment_failed,upi_payment_failed,True
+"Wrong DPD reported to credit bureau, I paid EMI on time. Correct it Worst experience!!",credit_report_dispute,credit_report_dispute,True
+"UPI PIN reset not working, getting error after entering debit card details Worst experience!!",account_access,account_access,True
+"transaction failed at Lulu Mall counter, amount debited Rs 450. Need reversal urgently",upi_payment_failed,upi_payment_failed,True
+i did not do this transaction of rs 15000. someone hacked my account. block it immediately customer care not responding.,unauthorized_transaction,unauthorized_transaction,True
+cashback kab aayega? 11 din ho gaye I am a loyla customer for 11 years.,refund_cashback,refund_cashback,True
+KYC verification failing again and again. Aadhaar OTP not coming,refund_cashback,kyc_issue,False
+"Video KYC call got disconnected 4 times, account still not activated Please resolve asap.",kyc_issue,kyc_issue,True
+"UPI PIN reset not working, getting error after entering debit card details Very disappointed with service.",account_access,account_access,True
+order cancelled on milma booth but refund not received after 11 days already raised ticket 8064883466 but no response. also i did not do this transactio nof rs 49000. someone hacked my account. block it immediately,refund_cashback,refund_cashback,True
+Cashback of Rs 450 promised on Myntra payment not credited yet I am a loyal customer for 2 years.,refund_cashback,refund_cashback,True
+"NOC not received after full repayment, credit score affected",credit_report_dispute,credit_report_dispute,True
+Paisa poyi but payment failed ennu kanikkunnu. Rs 9999. Please refund cheyyu Kindly do the needful.,upi_payment_failed,upi_payment_failed,True
+payment stuck in pending status for 2 days. rs 2500 sent to swiggy ont received by them i am a loyal customer for 2 years. also refund initiated by merchant on 2/7 but not reflecting in my account,upi_payment_failed,refund_cashback,False
+Why is my EMI amount Rs 199 when the app showed lower at sanction time? Explain interest calculation Worst experience!!,emi_interest_query,emi_interest_query,True
+order cancelled on swiggy but refund not received after 3 days,refund_cashback,refund_cashback,True
+Received OTP and then Rs 199 debited to unknown UPI id. I never shared OTP. Fraud Worst experience!!,unauthorized_transaction,unauthorized_transaction,True
+cashback kab aayega? 10 din ho gaye,refund_cashback,refund_cashback,True
+Changed my phone and now app not opening my account. SIM binding failed Also order cancelled on Amazon but refund not received after 3 days,account_access,account_access,True
+Order cancelled on Zomato but refund not received after 14 days Kindly do the enedful.,refund_cashback,refund_cashback,True
+changed my phone and now app not opening m yaccount. sim binding failed very disappointed with service.,account_access,account_access,True
+Paisa poyi but payment failed ennu kanikkunnu. Rs 15000. Please refund cheyyu Also interest rate charged is different from what was told. please share loan statement,upi_payment_failed,upi_payment_failed,True
+paisa poyi but payment failed ennu kanikkunnu. rs 49000. please refund cheyyu i am a loyal customer for 11 years.,upi_payment_failed,upi_payment_failed,True
+"upi payment failed but amount deducted, ref no 5387623630. its been 14 days, still not reversed",upi_payment_failed,upi_payment_failed,True
+Interest rate charged is different from what was told. Please share loans tatement Please resolve asap.,emi_interest_query,emi_interest_query,True
+Changed my phone and now app not opening my account. SIM binding failed Very disappointed with service.,account_access,account_access,True
+Refund initiated by merchant on 17/7 but not reflecting in my account Customer care not responding.,refund_cashback,refund_cashback,True
+"video kyc call got disconnected 3 times, account still not activated customer care not responding.",kyc_issue,kyc_issue,True
+Money debited from my account but IRCTC says payment failed. Txn of Rs 15000 on 23/1. Please refund I am a loyal customer for 9 years. Also recovery agent came to my office and shouted in front of colleagues. emi was only 9 days late,upi_payment_failed,loan_recovery_harassment,False
+Cashback of Rs 2500 promised on KSEB bill payment not credited yet,refund_cashback,refund_cashback,True
+Paisa poyi but payment failed ennu kanikkunnu. Rs 2500. Please refund cheyyu,upi_payment_failed,upi_payment_failed,True
+Order cancelled on Amazon but refund not received after 3 days,refund_cashback,refund_cashback,True
+"NOC not received after full repayment, credit score affected Pls help",credit_report_dispute,credit_report_dispute,True
+Interes trate charged is different from what was told. Please share loan statement I am a loyal customer for 6 years.,emi_interest_query,emi_interest_query,True
+My CIBIL shows overdue for a loan I already closed. Please send closure update to bureau I am a loyal customer for 3 years.,credit_report_dispute,credit_report_dispute,True
+Agents are using abusive language over phone for pending EMI of Rs 5000. Will complain to RBI Already raised ticket 8297172403 but no response.,loan_recovery_harassment,loan_recovery_harassment,True
+Loan closed on 19/11 but credit report still shows active. Score dropped,loan_recovery_harassment,credit_report_dispute,False
+My PAN details are correct but app shows KYC rejected. Please verify manually Kindly do the needful.,kyc_issue,kyc_issue,True
+paisa poyi but payment failed ennu kanikkunnu. rs 9999. please refund cheyyu pls help,upi_payment_failed,upi_payment_failed,True
+scratch card reward not credited to wallet. offer said rs 450 cashback kindly do the needful.,refund_cashback,refund_cashback,True
+Refund initiated by merchant on 4/10 but not reflecting in my account I am a loyal customer for 11 years.,refund_cashback,refund_cashback,True
+kyc verification failing again and again. aadhaar otp not coming also agents are using abusive language over phone for pending emi of rs 15000. will complain to rbi,kyc_issue,kyc_issue,True
+"selfie verification failing, face not matching error. tried 4 times",kyc_issue,kyc_issue,True
+"Got a call from fake customer care, they asked me to scan QR and Rs 9999 gone",unauthorized_transaction,unauthorized_transaction,True
+"transaction failed at zomato counter, amount debited rs 450. need reversal urgently very disappointed with service.",upi_payment_failed,upi_payment_failed,True
+paisa kat gaya lekin payment fail dikha raha hai. Rs 1200 please check Please resolve asap.,upi_payment_failed,upi_payment_failed,True
+Interest rate charged is different from what was told. Please share loan statement Please resolve asap.,emi_interest_query,emi_interest_query,True
+Settled status showing in CIBIL instead of closed. I paid full amount,credit_report_dispute,credit_report_dispute,True
+"transaction failed at Lulu Mall counter, amount debited Rs 2500. Need reversal urgently",upi_payment_failed,upi_payment_failed,True
+Interest rate charged is different from what was told. Please share loan statement,emi_interest_query,emi_interest_query,True
+"scratch card reward not credited to wallet. offer said rs 2500 cashback customer care not responding. also transaction failed at local kirana counter, amount debited rs 2500. need reversal urgently",refund_cashback,refund_cashback,True
+Payment stuck in pending status for 12 days. Rs 1200 sent to Lulu Mall not received by them Customer care not responding.,upi_payment_failed,upi_payment_failed,True
+"KYC pending for 3 days, cannot use wallet. Documents already uploaded Please resolve asap.",kyc_issue,kyc_issue,True
+money debited from my account but petrolp ump says payment failed. txn of rs 15000 on 26/4. please refund worst experience!!,upi_payment_failed,upi_payment_failed,True
+"Mobile number changed, need to update in account but app does not allow I am a loyal customer for 11 years.",account_access,account_access,True
+paisa kat gaya lekin payment fail dikha raha hai. Rs 199 please check Kindly do the needful. Also interest rate charged is different from what was told. please share loan statement,upi_payment_failed,emi_interest_query,False
+cashback kab aayega? 12 din ho gaye Worst experience!!,refund_cashback,refund_cashback,True
+"wrong dpd reported to credit bureau, i paid emi on time. correct it",credit_report_dispute,credit_report_dispute,True
+Paisa poyi but payment failed ennu kanikkunnu. Rs 2500. Please refund cheyyu Customer care not responding.,upi_payment_failed,upi_payment_failed,True
+Paisa poyi but payment failed ennu kanikkunnu. Rs 2500. Please refund cheyyu Worst experience!!,upi_payment_failed,upi_payment_failed,True
+Can I change my EMI date from 16/11 to month end? salary comes lat eVery disappointed with service.,emi_interest_query,emi_interest_query,True
+Changed my phone and now app not opening my account. SIM binding failed Already raised ticket 8779646063 but no response.,account_access,account_access,True
+"Returned the product to Amazon, refund status shows processed but no money I am a loyal customer for 11 years.",refund_cashback,refund_cashback,True
+Payment stuck in pending status for 6 days. Rs 9999 sent to Myntra not received by them Please resolve asap.,upi_payment_failed,upi_payment_failed,True
+paisa kat gaya lekin payment fail dikha raha hai. rs 450 please check i am a loyal customer for 8 years.,upi_payment_failed,upi_payment_failed,True
+Why is my EMI amount Rs 15000 when the app showed lower at sanction time? Explain interest calculation Please resolve asap. Also scratch card reward not credited to wallet. offer said rs 15000 cashback,kyc_issue,emi_interest_query,False
+"transaction failed at amazon counter, amount debited rs 199. need reversal urgently kindly do the needful.",upi_payment_failed,upi_payment_failed,True
+"name mismatch between pan and aadhaar showing in kyc, how to fix",kyc_issue,kyc_issue,True
+Why is my EMI amount Rs 1200 when the app showed lower at sanction time? Explain interest calculation I am a loyal customer for 6 years.,emi_interest_query,emi_interest_query,True
+My PAN details are correct but app shows KYC rejected. Please verify manually I am a loyal customer for 2 years.,kyc_issue,kyc_issue,True
+"Paisa poyi but payment failed ennu kanikkunnu. Rs 2500. Please refund cheyyu Already raised ticket 4037754459 but no response. Also name mismatch between pan and aadhaar showing in kyc, how to fix",upi_payment_failed,upi_payment_failed,True
+Changed my phone and now app not opening my account. SIM binding failed,account_access,account_access,True
+"UPI payment failed but amount deducted, ref no 5495782777. Its been 6 days, still not reevrsed Pls help",upi_payment_failed,upi_payment_failed,True
+why is my emi amount rs 9999 when the app showed lower at sanction time? explain interest calculation,emi_interest_query,emi_interest_query,True
+cashback kab aayega? 7 din ho gaye i am a loyal customer for 7 years.,refund_cashback,refund_cashback,True
+Bureau shows a loan I never took from your company. Identity misuse?,credit_report_dispute,credit_report_dispute,True
+loan closed on 2/7 but credit report still shows active. score dropped already raised ticket 6326385043 but no response.,credit_report_dispute,credit_report_dispute,True
+interest rate charged is different from what was told. please share loan statement please resolve asap.,emi_interest_query,emi_interest_query,True
+"UPI payment failed but amount deducted, ref no 4738731184. Its been 10 days, still not reversed",upi_payment_failed,upi_payment_failed,True
+cashback kab aayega? 7 din ho gaye Customer care not responding.,refund_cashback,refund_cashback,True
+"cannot login to app, keeps saying session expired already raised ticket 7284803965 but no response.",account_access,account_access,True
+"NOC not received after full repayment, credit score affected Already raised ticket 2973367447 but no response. Also collection executive is calling my contacts list people. i never gave consent for this. stop this",credit_report_dispute,loan_recovery_harassment,False
+mere account se bina bataye Rs 49000 transfer ho gaya. fraud hua hai please help Customer care not responding.,unauthorized_transaction,unauthorized_transaction,True
+my pan details are correct but app shows kyc rejected. please verify manually very disappointed with service. also changed my phone and now app not opening my account. sim binding failed,kyc_issue,account_access,False
+Why is my EMI amount Rs 2500 when the app showed lower at sanction time? Explain interest calculation Very disappointed with service.,emi_interest_query,emi_interest_query,True
+KYC verification failing again and again. Aadhaar OTP not coming,kyc_issue,kyc_issue,True
+"Name mismatch between PAN and Aadhaar showing in KYC, how to fix",kyc_issue,kyc_issue,True
+Payment stuck in pending status for 9 days. Rs 9999 sent to Myntra not received by them I am a loyal customer for 9 years.,upi_payment_failed,upi_payment_failed,True
+why is my emi amount rs 1200 when the app showed lower at sanction time? explain interest calculation kindly do the needful.,emi_interest_query,emi_interest_query,True
+Agents are using abusive language over phone for pending EMI of Rs 9999. Will complain to RBI Customer care not responding.,loan_recovery_harassment,loan_recovery_harassment,True
+"Wrong DPD reported to credit bureau, I paid EMI on time. Correct it Already raised ticket 4348695885 but no response.",credit_report_dispute,credit_report_dispute,True
+KYC veirfication failing again and again. Aadhaar OTP not coming Already raised ticket 4356914148 but no response.,kyc_issue,kyc_issue,True
+kyc verification failing again and again. aadhaar otp not coming,kyc_issue,kyc_issue,True
+Agents are using abusive language over phone for pending EMI of Rs 49000. Will complain to RBI Please resolve asap.,loan_recovery_harassment,loan_recovery_harassment,True
+My PAN details are correct but app shows KYC rejected. Please verify manually Very disappointed with service.,kyc_issue,kyc_issue,True
+"upi payment failed but amount deducted, ref no 6444703575. its been 9 days, still not reversed",upi_payment_failed,upi_payment_failed,True
+Changed my phone and now app not opening my account. SIM binding failed Customer care not responding.,account_access,account_access,True
+unknown device logged into my account and made 8 transactions. need chargeback kindly do the needful.,unauthorized_transaction,unauthorized_transaction,True
+Refund initiated by merchant on 6/4 but not reflecting in my account Very disappointe dwith service.,refund_cashback,refund_cashback,True
+"Refund initiated by merchant on 8/10 but not reflecting in my account Pls help Also upi payment failed but amount deducted, ref no 2824834684. its been 14 days, still not reversed",refund_cashback,refund_cashback,True
+my account was used at 2 am to send money to 3895835077. i was sleeping. please freeze account very disappointed with service.,refund_cashback,unauthorized_transaction,False
+"wrong dpd reported to credit bureau, i paid emi on time. correct it kindly do the needful.",credit_report_dispute,credit_report_dispute,True
+Scratch card reward not credited to wallet. offer said Rs 9999 cashback Pls help,refund_cashback,refund_cashback,True
+payment stuck in pending status for 3 days. rs 5000 sent to lulu mall not received by them please resolve asap.,upi_payment_failed,upi_payment_failed,True
+paisa kat gaya lekin payment fail dikha raha hai. Rs 2500 please check Already raised ticket 1086834731 but no response.,upi_payment_failed,upi_payment_failed,True
+Order cancelled on Myntra but refund not received after 7 days Pls help,refund_cashback,refund_cashback,True
+Cashback of Rs 450 promised on local kirana payment not credited yet I am a loyal customer for 7 years.,refund_cashback,refund_cashback,True
+collection executive is calling my contacts list people. i never gave consent for this. stop this already raised ticket 3538031987 but no response.,loan_recovery_harassment,loan_recovery_harassment,True
+"paisa kat gaya lekin payment fail dikha raha hai. rs 450 please check also wrong dpd reported to credit bureau, i paid emi on time. correct it",upi_payment_failed,credit_report_dispute,False
+paisa kat gaya lekin payment fail dikha raha hai. Rs 9999 please check,upi_payment_failed,upi_payment_failed,True
+Recovery agent came to my office and shouted in front of colleagues. EMI was only 5 days late Pls help Also interest rate charged is different from what was told. please share loan statement,loan_recovery_harassment,loan_recovery_harassment,True
+"Returned the product to Myntra, refund status shows processed but no money I am a loyal customer for 13 years.",refund_cashback,refund_cashback,True
+Processing fee deducted was higher than mentioned in key fact statement Pls help,emi_interest_query,emi_interest_query,True
+Changed my phone and now app not opening my account. SIM binding failed Customer care not responding.,account_access,account_access,True
+cashback of rs 15000 promised on milma booth payment not credited yet pls help,refund_cashback,refund_cashback,True
+Why is my EMI amount Rs 1200 when the app showed lower at sanction time? Explain interest calculation Please resolve asap.,emi_interest_query,emi_interest_query,True
+paisa poyi but payment failed ennu kanikkunnu. rs 5000. please refund cheyyu customer care not responding.,upi_payment_failed,upi_payment_failed,True
+agents are using abusive language over phone for pending emi of rs 2500. will complain to rbi pls help,loan_recovery_harassment,loan_recovery_harassment,True
+paisa kat gaya lekin payment fail dihka raha hai. rs 5000 please check worst experience!! also bureau shows a loan i never took from your company. identity misuse?,upi_payment_failed,credit_report_dispute,False
+KYC verification failing again and again. Aadhaar OTP not coming I am a loyal customer for 8 years.,kyc_issue,kyc_issue,True
+paisa kat gaya lekin payment fail dikha raha hai. Rs 9999 please check,upi_payment_failed,upi_payment_failed,True
+cashback kab aayega? 13 din ho gaye Customer care not responding.,refund_cashback,refund_cashback,True
+Changed my phone an dnow app not opening my account. SIM binding failed,account_access,account_access,True
+"cannot login to app, keeps saying session expired",account_access,account_access,True
+App crashes when I open the passbook section. Using android phone Very disappointed with service.,account_access,account_access,True
+paisa kat gaya lekin payment fail dikha raha hai. rs 15000 please check pls help,upi_payment_failed,upi_payment_failed,True
+"transaction failed at Zomato counter, amount debited Rs 15000. Need reversal urgently Also wrong dpd reportde to credit bureau, i paid emi on time. correct it",upi_payment_failed,upi_payment_failed,True
+scratch card reward not credited to wallet. offer said rs 15000 cashback please resolve asap.,refund_cashback,refund_cashback,True
+i did not do this transaction of rs 15000. someone hacked my account. block it immediately please resolve asap.,unauthorized_transaction,unauthorized_transaction,True
+Unknown device logged into my account and made 8 transatcions. Need chargeback Kindly do the needful.,unauthorized_transaction,unauthorized_transaction,True
+Want to know foreclosure charges if I close loan early. Outstanding is Rs 199 Worst experience!!,emi_interest_query,emi_interest_query,True
+"loan wale log baar baar call kark edhamki de rahe hain, family ko bhi call kiya",loan_recovery_harassment,loan_recovery_harassment,True
+Settled status showing in CIBIL instead of closed. I paid full amount Kindly do the needful.,credit_report_dispute,credit_report_dispute,True
+loan closed on 6/11 but credit report still shows active. score dropped already raised ticket 3692778140 but no response.,credit_report_dispute,credit_report_dispute,True
+Payment stuck in pending status for 9 days. Rs 2500 sent to Lulu Mall not received by them,upi_payment_failed,upi_payment_failed,True
+"transaction failed at local kirana counter, amount debited Rs 1200. Need reversal urgently",upi_payment_failed,upi_payment_failed,True
+Changed my phone and now app not opening my account. SIM binding failed Very disappointed with service.,account_access,account_access,True
+my cibil shows overdue for a loan i already closed. please send closure update to bureau kindly do the needful.,credit_report_dispute,credit_report_dispute,True
+"UPI PIN reset not working, getting error after entering debit card details Very disappointed with service.",account_access,account_access,True
+order cancelled on local kirana but refund not received after 5 dasy kindly do the needful.,refund_cashback,refund_cashback,True
+Want to know foreclosure charges if I close loan early. Outstanding is Rs 5000 Please resolve asap.,emi_interest_query,emi_interest_query,True
+"UPI PIN reset not working, getting error after entering debit card details Worst experience!!",account_access,account_access,True
+"KYC pending for 4 days, cannot use wallet. Documents already uploaded Pls help",kyc_issue,kyc_issue,True
+cashback kab aayega? 6 din ho gaye Pls help,refund_cashback,refund_cashback,True
+"Returned the product to Amazon, refund status shows processed but no money Worst experience!!",refund_cashback,refund_cashback,True
+Processing fee deducted was higher than mentioned in key fact statement Please resolve asap.,emi_interest_query,emi_interest_query,True
+payment stuck in pending status for 8 days. rs 5000 sent to bigbasket not received by them very disappointed with service.,credit_report_dispute,upi_payment_failed,False
+"selfie verification failing, face not matching error. tried 12 times Please resolve asap. Also collection executive is calling my contacts list people. i never gave consent for this. stop this",kyc_issue,loan_recovery_harassment,False
+payment stuck in pending status for 7 days. rs 2500 sent to lulu mall not received by them i am a loyal customer for 7 years.,credit_report_dispute,upi_payment_failed,False
+Collection executive is calling my contacts list people. I never gave consent for this. Stop this Already raised ticket 4575716037 but no response.,loan_recovery_harassment,loan_recovery_harassment,True
+Cashback of Rs 49000 promised on Milma booth payment not credited yet Worst experience!!,refund_cashback,refund_cashback,True
+"Returned the product to Milma booth, refund status shows processed but no money",refund_cashback,refund_cashback,True
+"KYC pending for 14 days, cannot use wallet. Documents already uploaded Please resolve asap.",kyc_issue,kyc_issue,True
+Cashback of Rs 49000 promised on Lulu Mall payment not credited yet Kindly do the needful.,refund_cashback,refund_cashback,True
+Scratch card reward not credited to wallet. offer said Rs 49000 cashback,refund_cashback,refund_cashback,True
+I did not do this transaction of Rs 15000. Someone hacked my account. Block it immediately I am a loyal customer for 12 years.,unauthorized_transaction,unauthorized_transaction,True
+"KYC pending for 12 days, cannot use wallet. Documents already ulpoaded Customer care not responding.",kyc_issue,kyc_issue,True
+Want to know foreclosure charges if I close loan early. Outstanding is Rs 450 Worst experience!!,emi_interest_query,emi_interest_query,True
+"UPI PIN reset notw orking, getting error after entering debit card details",account_access,account_access,True
+paisa kat gaya lekin payment fail dikha raha hai. Rs 9999 please check Very disappointed with service.,upi_payment_failed,upi_payment_failed,True
+kyc verification failing again and again. aadhaar otp not coming pls help,kyc_issue,kyc_issue,True
+"Video KYC call got disconnected 4 times, account still not activated Kindly do the needful.",kyc_issue,kyc_issue,True
+Loan closed on 8/3 but credit report still shows active. Score rdopped Please resolve asap. Also app crashes when i open the passbook section. using android phone,credit_report_dispute,credit_report_dispute,True
+Cashback of Rs 15000 promised on Milma booth payment not credited yet Kindly do the needful.,refund_cashback,refund_cashback,True
+"KYC pending for 7 days, cannot use wallet. Documents already uploaded",kyc_issue,kyc_issue,True
+Why is my EMI amount Rs 5000 when the app showed lower at sanction time? Explain interest calculation Already raised ticket 5571316784 but no response.,emi_interest_query,emi_interest_query,True
+"Returned the product to KSEB bill, refund status shows processed but no money",refund_cashback,refund_cashback,True
+App crashes when I open the passbook section. Using android phone Worst experience!!,account_access,account_access,True
+Collection executive is calling my contacts list people. I never gave consent for this. Stop this Pls help,loan_recovery_harassment,loan_recovery_harassment,True
+"upi pin reset not working, getting error after entering debit card details",account_access,account_access,True
+why is my emi amount rs 15000 when the app showed lower at sanction time? explain interest calculation already raised ticket 6471351966 but no response.,emi_interest_query,emi_interest_query,True
+Money debited from my account but BigBasket says payment failed. Txn of Rs 2500 on 9/11. Please refund I am a loyal customer for 3 years.,upi_payment_failed,upi_payment_failed,True
+Scratch card reward not credited to wallet. offer said Rs 15000 cashback Worst experience!!,refund_cashback,refund_cashback,True
+"selfie verification failing, face not matching error. tried 3 times Worst experience!! Also received otp and then rs 2500 debited to unknown upi id. i never shared otp. fraud",kyc_issue,unauthorized_transaction,False
+Can I change my EMI date from 15/7 to month end? salary comes late Kindly do the needful.,emi_interest_query,emi_interest_query,True
+Unknownd evice logged into my account and made 2 transactions. Need chargeback,unauthorized_transaction,unauthorized_transaction,True
+My PAN dteails are correct but app shows KYC rejected. Please verify manually Worst experience!!,kyc_issue,kyc_issue,True
+Interest rate charged is different from what was told. Please share loan statement,emi_interest_query,emi_interest_query,True
+"Your recovery agents are calling my relatives and abusing them. This is harassment, I only missed one EMI",loan_recovery_harassment,loan_recovery_harassment,True
+"upi pyament failed but amount deducted, ref no 5459104592. its been 12 days, still not reversed very disappointed with service.",upi_payment_failed,upi_payment_failed,True
+Want to know foreclosure charges if I close loan early. Outstanding is Rs 49000,emi_interest_query,emi_interest_query,True
+"paisa kat gaya lekin payment fail dikha raha hai. Rs 2500 please check Also mobile number changed, need to update in account but app does not allow",upi_payment_failed,account_access,False
+Want to know foreclosure charges if I close loan early. Outstanding is Rs 9999 Pls help,emi_interest_query,emi_interest_query,True
+Payment stuck in pending status for 14 days. Rs 199 sent to BigBasket not received by them Worst experience!!,emi_interest_query,upi_payment_failed,False
+"video kyc call got disconnected 3 times, account still not activated",kyc_issue,kyc_issue,True
+Unknown device logged into my account and made 12 transactions. Need chargeback,unauthorized_transaction,unauthorized_transaction,True
+Interest rate charged is different from what was told. Plaese share loan statement,emi_interest_query,emi_interest_query,True
+"Mobile number changed, need to update in account but app does not allow Also mere account se bina bataye rs 9999 transfer ho gaya. fraud hua hai please help",account_access,unauthorized_transaction,False
+Refund initiated by merchant on 1/9 but not reflecting in my account Please resolve asap.,refund_cashback,refund_cashback,True
+Paisa poyi but payment failed ennu kanikkunnu. Rs 450. Please refund cheyyu,upi_payment_failed,upi_payment_failed,True
+"Account blocked after 7 wrong PIN attempts, how to unblock Already raised ticket 3445103517 but no response.",account_access,account_access,True
+"NOC not received after full repayment, credit score affected Customer care not responding.",credit_report_dispute,credit_report_dispute,True
+"UPI PIN reset not working, getting error after entering debit card details Worst experience!!",account_access,account_access,True
+Changed my phone and now app not opening my account. SIM binding failed Kindly do the needful.,account_access,account_access,True
+money debited from my account but swiggy says payment failed. txn of rs 5000 on 15/5. please refund pls help,upi_payment_failed,upi_payment_failed,True
+"Mobile number changed, need to update in account but app does not allow Already raised ticket 6571530374 but no response.",account_access,account_access,True
+"Name mismatch between PAN and Aadhaar showing in KYC, how to fix Also loan wale log baar baar call karke dhamki de rahe hain, family ko bhi call kiya",kyc_issue,loan_recovery_harassment,False
+"name mismatch between apn and aadhaar showing in kyc, how to fix worst experience!!",kyc_issue,kyc_issue,True
+"Account blocked after 10 wrong PIN attempts, how to unblock Very disappointed with service.",account_access,account_access,True
+paisa kat gaya lekin payment fail dikha raha hai. rs 49000 please check pls help,upi_payment_failed,upi_payment_failed,True
+"UPI payment failed but amount deducted, ref no 1329134218. Its been 5 days, still not reversed I am a olyal customer for 5 years.",upi_payment_failed,upi_payment_failed,True
+Paisa poyi but payment failed ennu kanikkunnu. Rs 2500. Please refund cheyyu Pls help,upi_payment_failed,upi_payment_failed,True
+i did not do this transaction of rs 199. someone hacked my account. block it immediately pls help,unauthorized_transaction,unauthorized_transaction,True
+Cashback of Rs 199 promised on Amazon payment not credited yet Worst experience!!,refund_cashback,refund_cashback,True
+cashback kab aayega? 2 din ho gaye worst experience!!,refund_cashback,refund_cashback,True
+Can I change my EMI date from 9/8 to month end? salary comes late,emi_interest_query,emi_interest_query,True
+"transaction failed at local kirana counter, amount debited rs 9999. need reversal urgently also noc not received after full repayment, credit score affected",upi_payment_failed,upi_payment_failed,True
+"loan wale log baar baar call karke dhamki de rahe hain, family ko bhi call kiya",loan_recovery_harassment,loan_recovery_harassment,True
+Want to know foreclosure charges if I close loan early. Outstanding is Rs 2500 Please resolve asap. Also mere account se bina bataye rs 2500 transfer ho gaya. fraud hua hai please help,emi_interest_query,unauthorized_transaction,False
+"transaction failed at Flipkart counter, amount debited Rs 49000. Need reversal urgently",upi_payment_failed,upi_payment_failed,True
+Unknown device logged into my account and made 3 transactions. Need chargeback Very disappointed with service.,unauthorized_transaction,unauthorized_transaction,True
+Processing fee deducted was higher than mentioned in key fact statement Very disappointed with service.,emi_interest_query,emi_interest_query,True
+"NOC not received after full repayment, credit score affected Kindly do the needful.",credit_report_dispute,credit_report_dispute,True
+How many EMIs remaining? Need the repayment schedule for my loan Pls help,emi_interest_query,emi_interest_query,True
+"upi payment failed but amount deducted, ref no 8860486875. its been 13 days, still not reversed",upi_payment_failed,upi_payment_failed,True
+Why is my EMI amount Rs4 50 when the app showed lower at sanction time? Explain interest calculation Very disappointed with service.,emi_interest_query,emi_interest_query,True
+want to know foreclosure charges if i close loan early. outstanding is rs 450 worst experience!!,emi_interest_query,emi_interest_query,True
+"Video KYC call got disconnected 4 times, account still not activtaed Worst experience!!",kyc_issue,kyc_issue,True
+Order cancelled on Lulu Mall but refund not received after 11 days,refund_cashback,refund_cashback,True
+"Your recovery agents are calling my relatives and abusing them. This is harassment, I only missed one EMI Very disappointed with service.",loan_recovery_harassment,loan_recovery_harassment,True
+Paisa poyi but payment failed ennu kanikkunnu. Rs 9999. Please refund cheyyu,upi_payment_failed,upi_payment_failed,True
+settled status showing in cibil instead of closed. i paid full amount i am a loyal customer for 6 years.,credit_report_dispute,credit_report_dispute,True
+Agents are using abusive language over phone for pending EMI of Rs 5000. Will complain to RBI,loan_recovery_harassment,loan_recovery_harassment,True
+"Wrong DPD reported to credit bureau, I paid EMI on time. Correct it Customer care not responding. Also kyc pending for 7 days, cannot use wallet. documents already uploaded",credit_report_dispute,credit_report_dispute,True
+Recovery agent came to my office and shouted in front of colleagues. EMI was only 4 days late I am a loyal customer for 4 years.,loan_recovery_harassment,loan_recovery_harassment,True
+Cashback of Rs 2500 promised on KSEB bill payment not credited yet Customer care not responding.,refund_cashback,refund_cashback,True
+"got a call from fake customer care, they asked me to scan qr and rs 199 gone",unauthorized_transaction,unauthorized_transaction,True
+"My PAN details are correct but app shows KYC rejected. Please verify manually Very disappointed with service. Also transaction failed at petrol pump counter, amount debited rs 199. need reversal urgently",kyc_issue,kyc_issue,True
+Collection executive is calling my contacts list people. I never gave consent for this. Stop this,loan_recovery_harassment,loan_recovery_harassment,True
+"KYC pending for 12 days, cannot use wallet. Documents already uploaded Already raised ticket 6556339487 but no response.",kyc_issue,kyc_issue,True
+Unknown device logged into my account and made 7 transactions. Need chargeback Please resolve asap.,unauthorized_transaction,unauthorized_transaction,True
+"name mismatch between pan and aadhaar showing in kyc, how to fix already raised ticket 5446304216 but no response.",kyc_issue,kyc_issue,True
+"transaction failed at KSEB bill counter, amount debited Rs 450. Need reversal urgently Already raised ticket 2836048103 but no response.",upi_payment_failed,upi_payment_failed,True
+Money debited from my account but KSEB bill says payment failed. Txn of Rs 49000 on 6/9. Pleaes refund Already raised ticket 6783203780 but no response.,upi_payment_failed,upi_payment_failed,True
+"selfie verification failing, face not matching error. tried 5 times Very disappointed with service.",kyc_issue,kyc_issue,True
+KYC verification failing again and again. Aadhaar OTP not coming I am a loyal customer for 3 years.,kyc_issue,kyc_issue,True
+"selfie verification failing, face not matching error. tried 14 times",kyc_issue,kyc_issue,True
+collection executive is calling my contacts list people. i never gave consent for this. stop this,loan_recovery_harassment,loan_recovery_harassment,True
+Money debited from my account but IRCTC says payment failed. Txn of Rs 49000 on 24/4. Pleas erefund,upi_payment_failed,upi_payment_failed,True
+"Name mismatch between PAN and Aadhaar showing in KYC, how to fix",kyc_issue,kyc_issue,True
+"UPI payment failed but amount deducted, ref no 6408412925. Its been 11 days, still not reversed I am a loyal customer for 11 years.",upi_payment_failed,upi_payment_failed,True
+payment stuck in pending status for 4 days. rs 450 sent to kseb bill not received by them kindly do the needful. laso getting threatening calls from collection team at midnight. they said they will post my photo online,upi_payment_failed,loan_recovery_harassment,False
+want to know foreclosure charges if i close loan early. ousttanding is rs 5000 very disappointed with service.,emi_interest_query,emi_interest_query,True
+"Wrong DPD reported to credit bureau, I paid EMI on time. Correct it Kindly do the needful.",credit_report_dispute,credit_report_dispute,True
+Why is my EMI amount Rs 450 when the app showed lower at sanction time? Explain interest calculation,emi_interest_query,emi_interest_query,True
+"transaction failed at kseb bill counter, amount debited rs 1200. need reversal urgently please resolve asap.",upi_payment_failed,upi_payment_failed,True
+Want to know foreclosure charges if I close loan early. Outstanding is Rs 5000,emi_interest_query,emi_interest_query,True
+Cashback of Rs 15000 pormised on local kirana payment not credited yet Very disappointed with service.,refund_cashback,refund_cashback,True
+App crashes when I open the passbook section. Using android phone I am a loyal customer for 12 years.,account_access,account_access,True
+mere account se bina bataye rs 5000 transfer ho gaya. fraud hua hai please help kindly do the needful.,unauthorized_transaction,unauthorized_transaction,True
+Cashback of Rs 1200 promised on BigBasket payment not credited yet Very disappointed with service.,emi_interest_query,refund_cashback,False
+Processing fee deducted was higher than mentioned in key fact statement Very disappointed with service.,emi_interest_query,emi_interest_query,True
+"Mobile number changed, need to update in account but app does not allow Worst experience!!",account_access,account_access,True
+"cashback kab aayega? 11 din ho gaye Pls help Also kyc pending for 11 days, cannot use wallet. documents already uploaded",refund_cashback,refund_cashback,True
+"upi pin reset not working, getting error after entering debit card details",account_access,account_access,True
+refund initiated by merchant on 1/3 but not reflecting in my account i am a loyal customer for 5 years.,refund_cashback,refund_cashback,True
+"Video KYC call got disconnected 8 times, account still not activated I am a loyal customerf or 8 years.",kyc_issue,kyc_issue,True
+"Got a call from fake customer care, they asked me to scan QR and Rs 49000 gone Kindly do the needful. Also kyc verification failing again and again. aadhaar otp not coming",unauthorized_transaction,unauthorized_transaction,True
+Interest rat echarged is different from what was told. Please share loan statement Please resolve asap.,emi_interest_query,emi_interest_query,True
+"upi payment failed but amount deducted, ref no 3185190920. its been 8 days, still not reversed kindly do the needful.",upi_payment_failed,upi_payment_failed,True
+I did not do this transaction of Rs 199. Someone hacked my account. Block it immediately Kindly do the needful.,unauthorized_transaction,unauthorized_transaction,True
+kyc verification failing again and again. aadhaar otp not coming also mere account se bina bataye rs 199 transfer ho gaya. fraud hua hai please help,kyc_issue,unauthorized_transaction,False
+"selfie verification failing, face not matching error. tried 9 times kindly do the needful.",kyc_issue,kyc_issue,True
+"UPI payment failed but amount deducted, ref no 5157723619. Its been 4 days, still not reversed Please resolve asap.",upi_payment_failed,upi_payment_failed,True
+"upi payment failed but amount deducted, ref no 1014921894. its been 12 days, still not reversed",upi_payment_failed,upi_payment_failed,True
+Interest rate charged is different from what was told. Pleas eshare loan statement Worst experience!!,emi_interest_query,emi_interest_query,True
+"Name mismatch between PAN and Aadhaar shownig in KYC, how to fix",kyc_issue,kyc_issue,True
+"KYC pending for 5 days, cannot use wallet. Documents already uploaded Customer care not responding.",kyc_issue,kyc_issue,True
+Agents are using abusive language over phone for pending EMI of Rs 5000. Will complain to RBI Very disappointed with service.,loan_recovery_harassment,loan_recovery_harassment,True
+Paisa poyi but payment failed ennu kanikkunnu. Rs 15000. Please refund cheyyu Customer care not responding.,upi_payment_failed,upi_payment_failed,True
+"transaction failed at Zomato counter, amount debited Rs 5000. Need reversal urgently",upi_payment_failed,upi_payment_failed,True
+"Got a call from fake customer care, they asked me to scan QR and Rs 49000 gone Already raised ticket 1011719064 but no response.",unauthorized_transaction,unauthorized_transaction,True
+paisa kat gaya lekin payment fail dikha raha hai. Rs 15000 please check Already raised ticket 5186683646 but no response.,upi_payment_failed,upi_payment_failed,True
+Cashback of Rs 49000 promised on Lulu Mall payment not credited yet Already raised ticket 6648530081 but no response.,refund_cashback,refund_cashback,True
+"Returned the product to IRCTC, refund status shows processed but no money",refund_cashback,refund_cashback,True
+"Name mismatch between PAN and Aadhaar showing in KYC, how to fix Customer care not responding.",kyc_issue,kyc_issue,True
+Unknown device logged into my account and made 10 transactions. Need chargeback Pls help,unauthorized_transaction,unauthorized_transaction,True
+Interest rate charged is different from what was told. Please share loan statement Worst experience!!,emi_interest_query,emi_interest_query,True
+Payment stuck in pending status for 9 days. Rs 15000 sent to KSEB bill not received by them Kindly do the needful.,upi_payment_failed,upi_payment_failed,True
+payment stuck in pending status for 11 days. rs 1200 sent to lulu mall not received by them pls help,upi_payment_failed,upi_payment_failed,True
+paisa kat gaya lekin payment fail dikha raha hai. rs 49000 please check please resolve asap.,upi_payment_failed,upi_payment_failed,True
+Order cancelled on local kirana but refund not received after 7 days Customer care not responding.,refund_cashback,refund_cashback,True
+money debited from my account but irctc says payment failed. txn of rs 199 on 23/9. please refund customer care not responding.,upi_payment_failed,upi_payment_failed,True
+order cancelled on zomato but refund not received after 11 days,refund_cashback,refund_cashback,True
+"selfie verification failing, face not matching error. tried 13 times Also settled status showing in cibil instead of closed. i paid full amount",kyc_issue,kyc_issue,True
+"Name mismatch between PAN and Aadhaar showing in KYC, how to fix",kyc_issue,kyc_issue,True
+Scratch card reward not credited to wallet. offer said Rs 9999 cashback,refund_cashback,refund_cashback,True
+how many emis remaining? need the repayment schedule for my loan kindly do the needful.,emi_interest_query,emi_interest_query,True
+"UPI payment failed but amount deducted, ref no 3160774240. Its been 5 days, still not reversed Kindly do the needful.",upi_payment_failed,upi_payment_failed,True
+"Video KYC call got disconnected 8 times, account still not activated Kindly do the needful.",kyc_issue,kyc_issue,True
+My PAN details are correct but app shows KYC rejected. Please verify manually,credit_report_dispute,kyc_issue,False
+payment stuck in pending status for 4 days. rs 2500 sent to milma booth not received by them pls help,upi_payment_failed,upi_payment_failed,True
+"transatcion failed at local kirana counter, amount debited Rs 49000. Need reversal urgently Also how many emis remaining? need the repayment schedule for my loan",upi_payment_failed,upi_payment_failed,True
+"Video KYC call got disconnected 8 times, account still not activated Kindly do the needful.",kyc_issue,kyc_issue,True
+changed my phone and now app not opening my account. sim binding failed,account_access,account_access,True
+My CIBIL shows overdue for a loan I already closed. Please send closure update to bureau I am a loyal customer for 9 years.,credit_report_dispute,credit_report_dispute,True
+I did not do this transaction of Rs 15000. Someone hacked my account. Block it immediately Pls help,unauthorized_transaction,unauthorized_transaction,True
+I did not do this transaction of Rs 49000. Someone hacked my account. Block it immediately Customer care not responding.,unauthorized_transaction,unauthorized_transaction,True
+settled status showing in cibil instead of closed. i paid full amount please resolve asap.,credit_report_dispute,credit_report_dispute,True
+Interest rate charged is different from what was told. Please share loan statement,emi_interest_query,emi_interest_query,True
+paisa kat gaya lekin payment fail dikha rhaa hai. Rs 15000 please check Customer care not responding.,upi_payment_failed,upi_payment_failed,True
+Why is my EMI amount Rs 15000 when the app showed lower at sanction time? Explain interest calculation iKndly do the needful.,emi_interest_query,emi_interest_query,True
+"Cannot login to app, keeps saying session expired Kindly do the needful.",account_access,account_access,True
+"transaction failed at Swiggy counter, amount debited Rs 49000. Need reversal urgently Kindly do the needful.",upi_payment_failed,upi_payment_failed,True
+cashback of rs 49000 promised on bigbasket payment not credited yet already raised ticket 7954881911 but no response.,refund_cashback,refund_cashback,True
+Refund initiated by merchant on 18/4 but not reflecting in my account Please resolve asap.,refund_cashback,refund_cashback,True
+"loan wale log baar baar call karke dhamki de rahe hain, family ko bhi call kiya Also transaction failed at BigBasket counter, amount debited rs 5000. need reversal urgently",loan_recovery_harassment,loan_recovery_harassment,True
+Recovery agent came to my ofifce and shouted in front of colleagues. EMI was only 2 days late Please resolve asap.,loan_recovery_harassment,loan_recovery_harassment,True
+"kyc pending for 8 days, cannot use wallet. documents already uploaded please resolve asap.",kyc_issue,kyc_issue,True
+interest rate charged is different from what was told. please share loan statement kindly do the needful.,emi_interest_query,emi_interest_query,True
+"UPI payment failed but amount deducted, ref no 4133611327. Its been 5 days, still not reversed",upi_payment_failed,upi_payment_failed,True
+"Returned the product to BigBasket, refund status shows processed but no money eVry disappointed with service.",refund_cashback,refund_cashback,True
+"cannot login to app, keeps saynig session expired already raised ticket 6225493189 but no response.",account_access,account_access,True
+money debited from my account but flipkart says payment failed. txn of rs 1200 on 21/8. please refund please resolve asap.,upi_payment_failed,upi_payment_failed,True
+Money debited from my account but Lulu Mall says payment failed. Txn of Rs 15000 on 5/9. Please refund Kindly do the needful.,upi_payment_failed,upi_payment_failed,True
+"KYC pending for 5 days, cannot use wallet. Documents already uploaded",kyc_issue,kyc_issue,True
+interest rate charged is different from what was told. please share loan statement already raised ticket 1196815139 but no response.,emi_interest_query,emi_interest_query,True
+Money debited from my account but Milma booth says payment failed. Txn of Rs 49000 on 24/11. Please refund Kindly do the needful.,upi_payment_failed,upi_payment_failed,True
+collection executive is calling my contacts list people. i never gave consent for this. stop this,loan_recovery_harassment,loan_recovery_harassment,True
+paisa kat gaya lekin payment fail dikha raha hai. rs 199 please check i am a loyal customer for 3 years.,upi_payment_failed,upi_payment_failed,True
+paisa kat gaya lekin payment fail dikha raha hia. Rs 1200 please check Already raised ticket 6381840641 but no response.,upi_payment_failed,upi_payment_failed,True
+Scratch card reward not credited to wallet. offer said Rs 450 cashback Kindly do the needful.,refund_cashback,refund_cashback,True
+Recovery agent came to my office and shouted in front of colleagues. EMI was only 12 days late,loan_recovery_harassment,loan_recovery_harassment,True
+want to know foreclosure charges if i close loan early. outstanding is rs 5000 please resolve asap.,emi_interest_query,emi_interest_query,True
+Interest rate charged is different from what was told. Please share loan statement Please resolve asap.,emi_interest_query,emi_interest_query,True
+"KYC pending for 5 days, cannot use wallet. Documents already uploaded Very disappointed with service.",kyc_issue,kyc_issue,True
+Getting threatening calls from collection team at 2 am. They said they will post my photo online Customer care not responding.,loan_recovery_harassment,loan_recovery_harassment,True
+Refund initiated by merchant on 27/9 but not reflecting in my account I am a loyal customer for 5 years.,refund_cashback,refund_cashback,True
+"paisa kat gaya lekin payment fail dikha raha hai. Rs 450 please check Also video kyc call got disconnected 6 times, account still not activated",upi_payment_failed,kyc_issue,False
+Payment stuck in pending status for 13 days. Rs 1200 sent to BigBasket not received by them Already raised ticket 6755925339 but no repsonse. Also app crashes when i open the passbook section. using android phone,upi_payment_failed,upi_payment_failed,True
+"returned the product to flipkart, refund status shows processed but no money",refund_cashback,refund_cashback,True
+"cannot login to app, keeps saying session expired pls help",account_access,account_access,True
+getting threatening calls from collection team at lunch time. they said they will post my photo online very disappointed with service. also unknown device logged into my account and made 8 transactions. need chargeback,loan_recovery_harassment,loan_recovery_harassment,True
+settled status showing in cibil instead of closed. i paid full amount pls help,credit_report_dispute,credit_report_dispute,True
+my account was used at 2 am to send money to 4442424711. i was sleeping. please freeze accuont pls help,unauthorized_transaction,unauthorized_transaction,True
+Agents are using abusive language over phone for pending EMI of Rs 5000. Will complain to RBI Customer care not responding.,loan_recovery_harassment,loan_recovery_harassment,True
+paisa kat gaya lekin payment fail dikha raha hai. Rs 500 0please check Very disappointed with service.,upi_payment_failed,upi_payment_failed,True
+Refund initiated by merchant on 12/3b ut not reflecting in my account,refund_cashback,refund_cashback,True
+Received OTP and then Rs 1200 debited to unknown UPI id. I never shared OTP. Fraud,unauthorized_transaction,unauthorized_transaction,True
+why is my emi amount rs 2500 when the app showed lower at sanction time? explain interest calculation please resolve asap.,emi_interest_query,emi_interest_query,True
+paisa poyi but payment failed ennu kanikkunnu. rs 15000. please refund cheyyu please resolve asap.,upi_payment_failed,upi_payment_failed,True
+Bureau shows a loan I never took from your company. Identity misuse?,credit_report_dispute,credit_report_dispute,True
+"UPI PIN reset not working, getting error after entering debit card details Please resolve asap. Also processing fee deducted was higher than mentioned in key fact statement",account_access,account_access,True
+why is my emi amount rs 450 when the app showed lower at sanction time? expalin interest calculation already raised ticket 8792305599 but no response.,emi_interest_query,emi_interest_query,True
+"wrong dpd reported to credit bureau, i paid emi on time. correct it also received otp and then rs 450 debited to unknown upi id. i never shared otp. fraud",credit_report_dispute,credit_report_dispute,True
+Recovery agent came to my office and shouted in front of colleagues. EIM was only 10 days late I am a loyal customer for 10 years.,loan_recovery_harassment,loan_recovery_harassment,True
+"cannot login to app, keeps saying session expired please resolve asap.",account_access,account_access,True
+"Account blocked after 5 wrnog PIN attempts, how to unblock",account_access,account_access,True
+Scratch card reward not credited to wallet. offer said Rs 2500 cashback Kindly do the needful.,refund_cashback,refund_cashback,True
+scratch card reward not credited to wallet. offer said rs 5000 cashback i am a loyal customer for 9 years.,refund_cashback,refund_cashback,True
+Interest rate charged is different from what was told. Please share loan statement Kindly do the needful.,emi_interest_query,emi_interest_query,True
+"UPI payment failed but amount deducted, ref no 7476120876. Its been 4 days, still not reversed Already raised ticket 7476120876 but no response.",upi_payment_failed,upi_payment_failed,True
+"Got a call from fake customer care, they asked me to scan QR and Rs 450 gone I am a loyal customer for 9 years.",unauthorized_transaction,unauthorized_transaction,True
+"changed my phone and now app not opening my account. sim binding failed customer care not responding. also upi payment failed but amount deducted, ref no 4638980522. its been 3 days, still not reversed",account_access,account_access,True
+"Got a call from fake customer care, they asked me to scan QR and Rs 199 gone Pls help",unauthorized_transaction,unauthorized_transaction,True
+"UPI PIN reset not working, getting error after netering debit card details Kindly do the needful.",account_access,account_access,True
+Payment stuck in pending status for 14 days. Rs 15000 sent to KSEB bill not received by them Worst experience!!,upi_payment_failed,upi_payment_failed,True
+"My CIBIL shows overdue for a loan I already closed. Please send closure update to bureau Already raised ticket 4339466700 but no response. Also kyc pending for 3 days, cannot use wallet. documents already uploaded",credit_report_dispute,credit_report_dispute,True
+"got a call from fake customer care, they asked me to scan qr and rs 5000 gone customer care not responding. also noc not received after full repayment, credit score affected",unauthorized_transaction,unauthorized_transaction,True
+Paias poyi but payment failed ennu kanikkunnu. Rs 49000. Please refund cheyyu,upi_payment_failed,upi_payment_failed,True
+KYC verification failing again and again. Aadhaar OTP not coming Very disappointed with service.,kyc_issue,kyc_issue,True
+Processing fee deducted was higher than mentioned in key fact statement I am a loyal customer for 10 years.,emi_interest_query,emi_interest_query,True
+I did not do this transaction of Rs 1200. Someone hacked my account. Block it immediately Already raised ticket 8646726254 but no response.,account_access,unauthorized_transaction,False
+"Why is my EMI amount Rs 2500 when the app showed lowe rat sanction time? Explain interest calculation Already raised ticket 5762848570 but no response. Also selfie verification failing, face not matching error. tried 10 times",emi_interest_query,kyc_issue,False
+payment stuck in pending status for 2 days. rs 49000 sent to petrlo pump not received by them already raised ticket 1979378198 but no response.,upi_payment_failed,upi_payment_failed,True
+Payment stuck in pending status for 8 days. Rs 5000 sent to Flipkart not received by them Already raised ticket 2907788350 but no response.,upi_payment_failed,upi_payment_failed,True
+cashback of rs 2500 promised on amazon payment not credited yet,refund_cashback,refund_cashback,True
+collection executive is calling m ycontacts list people. i never gave consent for this. stop this,loan_recovery_harassment,loan_recovery_harassment,True
+cashback kab aayega? 11 din ho gaye,refund_cashback,refund_cashback,True
+"Returned the product to Swiggy, refund status shows processed but no money Pls help",refund_cashback,refund_cashback,True
+"Cannot login to app, keeps saying session expired Customer care not ersponding.",account_access,account_access,True
+Money debited from my account but Lulu Mall says payment failed. Txn of Rs 199 on 23/8. Please refund Worst expreience!!,upi_payment_failed,upi_payment_failed,True
+cashback of rs 2500 promised on lulu mall payment not credited yet,refund_cashback,refund_cashback,True
+Unknown device logged into my account and made 2 transactions. Need chargeback Customer care not responding.,unauthorized_transaction,unauthorized_transaction,True
+"got a call from fake customer care, they asked me to scan qr and rs 450 gone please resolve asap.",unauthorized_transaction,unauthorized_transaction,True
+Want to know foreclosure charges if I close loan early. Outstanding is Rs 199 Already raised ticket 1767266481 but no response.,emi_interest_query,emi_interest_query,True
+mere account se bina bataye rs 5000 transfer ho gaya. fraud hua hai please help,unauthorized_transaction,unauthorized_transaction,True
+paisa kat gaya lekin payment fail dikha raha hai. Rs 199 please check Worst experience!!,upi_payment_failed,upi_payment_failed,True
+can i change my emi date from 5/1 to month end? salary comes late please resolve asap.,emi_interest_query,emi_interest_query,True
+I did not do this transaction of Rs 9999. Someone hacked my account. Block it immediately Already raised ticket 5737936634 but no response.,unauthorized_transaction,unauthorized_transaction,True
+"transaction failed at BigBasket counter, amount debited Rs 15000. Need reversal urgently Pls help Also order cancelled on BigBasket but refund not received after 9 days",upi_payment_failed,upi_payment_failed,True
+"kyc pending for 7 days, cannot use wallet. documents already uploaded pls help",kyc_issue,kyc_issue,True
+"Video KYC call got disconnected 5 times, account still not activated Pls help Also transaction failed at petrol pump counter, amount debited rs 15000. need reversal urgently",kyc_issue,kyc_issue,True
+"Video KYC call got disconnected 7 times, account still not activated Kindly do the needful.",kyc_issue,kyc_issue,True
+interest rate charged is different from what was tlod. please share loan statement i am a loyal customer for 6 years.,emi_interest_query,emi_interest_query,True
+my cibil shows overdue for a loan i already closed. please send closure update to bureau,credit_report_dispute,credit_report_dispute,True
+YKC verification failing again and again. Aadhaar OTP not coming I am a loyal customer for 3 years.,kyc_issue,kyc_issue,True
+"got a call from fake customer care, they asked me to scan qr and rs 49000 gone arleady raised ticket 6102021532 but no response.",unauthorized_transaction,unauthorized_transaction,True
+paisa kat gaya lekin payment fail dikha raha hai. Rs 1200 please check Please resolve asap.,upi_payment_failed,upi_payment_failed,True
+"collection executive is calling my contacts list people. i never gave consent for this. stop this i am a loyal customer for 12 years. also mobile number changed, need to update in account but app does not allow",loan_recovery_harassment,account_access,False
+"Got a call from fake customer care, they asked me to scan QR and Rs 5000 gone Worst experience!!",unauthorized_transaction,unauthorized_transaction,True
+scratch card reward not credited to wallet. offer said rs 15000 cashback already raised ticket 3777676436 but no response.,refund_cashback,refund_cashback,True
+"loan wale log baar baar call karke dhamki de rhae hain, family ko bhi call kiya",loan_recovery_harassment,loan_recovery_harassment,True
+Paisa poyi but payment failed ennu kanikkunnu. Rs 5000. Please refund cheyyu Worst experience!!,upi_payment_failed,upi_payment_failed,True
+"Name mismatch between PAN and Aadhaar showing in KYC, how to fix Very disappointed with service.",kyc_issue,kyc_issue,True
+"UPI payment failed but amount deducted, ref no 2089995344. Its been 10 days, still not reversed Kindly do the needful.",upi_payment_failed,upi_payment_failed,True
+"Got a call from fake customer care, they asked me to scan QR and Rs 2500 gone I am a loyal customer for 13 years.",unauthorized_transaction,unauthorized_transaction,True
+Changed my phone and now app not opening my account. SIM binding failed Very disappointed with service.,account_access,account_access,True
+"upi payment failed but amount deducted, ref no 7570005945. its been 13 days, still not reversed please resolve asap. also video kyc call got disconnected 13 times, account still not activated",upi_payment_failed,upi_payment_failed,True
+Getting threatening calls from collection team at midnight. They said they will post my photo online Worst experience!!,loan_recovery_harassment,loan_recovery_harassment,True
+Interest rate charged is different from what was told. Please share loan statement,emi_interest_query,emi_interest_query,True
+mere account se bina bataye rs 199 transfer ho gaya. fraud hua hai please help please resolve asap.,kyc_issue,unauthorized_transaction,False
+Processing fee deducted was higher than mentioned in key fact statement,emi_interest_query,emi_interest_query,True
+"Mobile number changed, need to update in account but app does not allow",account_access,account_access,True
+My PAN details are correct but app shows KYC rejected. Please verify manually Kindly do the needful.,kyc_issue,kyc_issue,True
+My PAN details are correct but app shows KYC rejected. Please verify manually Pls help,kyc_issue,kyc_issue,True
+can i change my emi date from 10/5 to month end? salary comes late,loan_recovery_harassment,emi_interest_query,False
+my cibil shows overdue for a loan i already closed. please send closure update to bureau customer care not responding.,credit_report_dispute,credit_report_dispute,True
+Changed my phone and now app not opening my account. SIM binding failed Worst experience!!,account_access,account_access,True
+"Cannot login to app, keeps saying session expired Please resolve asap.",account_access,account_access,True
+Why is my EMI amount Rs 1200 when the app showed lower at sanction time? Explain interest calculation I am a loyal customer for 6 years.,emi_interest_query,emi_interest_query,True
+"Your recovery agents are calling my relatives and abusing them. This is harassment, I only missed one EMI Please resolve asap.",loan_recovery_harassment,loan_recovery_harassment,True
+"Video KYC call got discnonected 7 times, account still not activated",kyc_issue,kyc_issue,True
+order cancelled on bigbasket but refund not received after 12 days very disappointed with service.,refund_cashback,refund_cashback,True
+"Name mismatch between PAN and Aadhaar showing in KYC, how to fix Very disappointed with service.",kyc_issue,kyc_issue,True
+Unknown device logged into my account and made 2 transactions. Need chargeback Customer care not responding.,unauthorized_transaction,unauthorized_transaction,True
+Paisa poyi but payment failed ennu kanikkunnu. Rs 15000. Please refund cheyyu Customer care not responding.,kyc_issue,upi_payment_failed,False
+Can I change my EMI date from 2/6 to month end? salary comes late Very disappointed with service.,emi_interest_query,emi_interest_query,True
+How many EMIs remaining? Need the repayment schedule for my loan,emi_interest_query,emi_interest_query,True
+"can i change my emi date from 21/8 to month end? salary comes late kindly do the needful. also video kyc call got disconnected 9 times, account still not activated",emi_interest_query,emi_interest_query,True
+"transaction failed at KSEB bill counter, amount debited Rs 199. Need reversal urgently Worst experience!!",upi_payment_failed,upi_payment_failed,True
+"Video KYC call got disconnected 12 times, account still not activated I am a loyal customer for 12 years.",kyc_issue,kyc_issue,True
+Order cancelled on Flipkart but refund not received after 10 days Kindly do the needful.,refund_cashback,refund_cashback,True
+Scratch card reward not credited to wallet. offer said Rs 15000 cashback Pls help,refund_cashback,refund_cashback,True
+"loan wale log baar baar call karke dhamki de rahe hain, family ko bhi call kiya Customer care not responding.",loan_recovery_harassment,loan_recovery_harassment,True
+How many EMIs remaining? Need the repayment schedule for my loan,emi_interest_query,emi_interest_query,True
+"selfie verification failing, face not matching error. tried 8 tiems",kyc_issue,kyc_issue,True
+"How many EMIs remaining? Need the repayment schedule for my loan Please resolve asap. Also kyc pending for 13 days, cannot use wallet. documents already uploaded",emi_interest_query,emi_interest_query,True
+My account was used at 2 am to send money to 6225531130. I was sleeping. Please freeze account Already raised ticket 6225531130 but no response.,unauthorized_transaction,unauthorized_transaction,True
+Refund initiated by merchant on 12/4 but not reflecting in my account Kindly do the needful.,refund_cashback,refund_cashback,True
+How many EMIs remaining? Need the repayment schedule for my loan Worst experience!!,emi_interest_query,emi_interest_query,True
+cashback kab aayega? 12 din ho gaye Already raised ticket 4549881021 but no response.,refund_cashback,refund_cashback,True
+"got a call from fake customer care, they asked me to scan qr and rs 199 gone pls help",unauthorized_transaction,unauthorized_transaction,True
+Unknown device logged into my account and made 4 transactions. Need chargeback Kindly do the needful.,unauthorized_transaction,unauthorized_transaction,True
+Refund initiated by merchant on 18/5 but not reflecting in my account Customer care not responding.,refund_cashback,refund_cashback,True
+want to know foreclosure charges if i close loan early. outstanding is rs 9999,emi_interest_query,emi_interest_query,True
+Processing fee deducted was higher than mentioned in key fact statement I am a loyal customer for 14 years.,emi_interest_query,emi_interest_query,True
+"Name mismatch between PAN and Aadhaar showing in KYC, how to fix Also received otp and then rs 49000 debited to unknown upi id. i never shared otp. fraud",upi_payment_failed,kyc_issue,False
+Can I change my EMI date from 25/5 to month end? salary comes late,emi_interest_query,emi_interest_query,True
+My account was used at lunch time to send money to 5148710547. I was sleeping. Please freeze account Kindly do the needful.,unauthorized_transaction,unauthorized_transaction,True
+cashback kab aayega? 13 din ho gaye,refund_cashback,refund_cashback,True
+paisa kat gaya lekin payment fail dikha raha hai. Rs 49000 please check Very disappointed with service.,upi_payment_failed,upi_payment_failed,True
+"Cannot login to app, kepes saying session expired Already raised ticket 3414849337 but no response.",account_access,account_access,True
+scratch card reward not credited to wallet. offer said rs 9999 cashback please resolve asap.,refund_cashback,refund_cashback,True
+changed my phone and now app not opening my account. sim binding failed already raised ticket 3333328178 but no response.,account_access,account_access,True
+payment stuck in pending status for 4 days. rs 1200 sent to petrol pump not received by them pls help,upi_payment_failed,upi_payment_failed,True
+"App crashes when I open the passbook section. Using android phone Also video kyc call got disconnected 2 times, account still not activated",account_access,account_access,True
+why is my emi amount rs 450 when the app showed lower at sanction time? explain interest calculation,emi_interest_query,emi_interest_query,True
+paisa kat gaya lekin payment fail dikha raha hai. Rs 199 please check Kindly do the needful.,upi_payment_failed,upi_payment_failed,True
+"Cnanot login to app, keeps saying session expired Worst experience!!",account_access,account_access,True
+Cashback of Rs 49000 promised on KSEB bill payment not credited yet Kindly do the needful.,loan_recovery_harassment,refund_cashback,False
+"UPI payment failed but amount deducted, ref no 1694914434. Its been 3 days, still not reversed Pls help",upi_payment_failed,upi_payment_failed,True
+interest rate charged is different from what was told. please share loan statement,emi_interest_query,emi_interest_query,True
+"transaction failed at Swiggy counter, amount debited Rs 450. Need reversal urgently Pls help",upi_payment_failed,upi_payment_failed,True
+Want to know foreclosure charges if I close loan early. Outstanding is Rs 450 Very disappointed with service.,emi_interest_query,emi_interest_query,True
+"video kyc call got disconnected 6 times, account still not activated",kyc_issue,kyc_issue,True
+my pan details are correct but app shows kyc rejected. please verify manually,kyc_issue,kyc_issue,True
+Refund initiated by merchant on 6/6 but not reflecting in my account Please resolve asap.,refund_cashback,refund_cashback,True
+Money debited from my account but KSEB bill says payment failed. Txn of Rs 450 on 14/7. Please refund,upi_payment_failed,upi_payment_failed,True
+Unknown device logged into my account and made 12 transactions. Need chargeback Kindly do the needful.,account_access,unauthorized_transaction,False
+App crashes when I open the passbook section. Using android phone,account_access,account_access,True
+received otp and then rs 1200 debited to unknown upi id. i never shared otp. fraud already raised ticket 2353542421 but no response.,unauthorized_transaction,unauthorized_transaction,True
+Scratch card reward not credited to wallet. offer said Rs 5000 cashback,refund_cashback,refund_cashback,True
+cashback kab aayega? 9 din ho gaye worst experience!!,refund_cashback,refund_cashback,True
+paisa kat gaya lekin payment fail dikha raha hai. Rs 15000 please check Worst experience!!,upi_payment_failed,upi_payment_failed,True
+"mobile number changed, need to update in account but app does not allow",account_access,account_access,True
+i did not do this trasnaction of rs 5000. someone hacked my account. block it immediately pls help,unauthorized_transaction,unauthorized_transaction,True
+Getting threatening calls from collection team at 2 am. They said they will post my photo online Already raised ticket 8847067064 but no response.,loan_recovery_harassment,loan_recovery_harassment,True
+mere account se bina bataye Rs 1200 transfer ho gaya. fraud hua hai please help Please resolve asap.,unauthorized_transaction,unauthorized_transaction,True
+cashback kab aayega? 6 dni ho gaye Very disappointed with service.,refund_cashback,refund_cashback,True
+"returned the product to myntra, refund status shows processed but no money",refund_cashback,refund_cashback,True
+app crashes when i open the passbook section. using android phone customer care not responding.,account_access,account_access,True
+Processing fee deducted was higher than mentioned in key fact statement Worst experinece!!,emi_interest_query,emi_interest_query,True
+Unknown device logged into my account and made 8 transactions. Need chargeback,unauthorized_transaction,unauthorized_transaction,True
+"How many EMIs remaining? Need the repayment schedule for my loan Worst experience!! Also mobile number changed, need to update in account but app does not allow",emi_interest_query,emi_interest_query,True
+App crashes when I open the passbook section. Using android phone Already raised ticket 4903894651 but no response.,account_access,account_access,True
+KYC verification failing again and again. Aadhaar OTP not coming Very disappointed with service.,kyc_issue,kyc_issue,True
+"cannot lgoin to app, keeps saying session expired worst experience!! also my pan details are correct but app shows kyc rejected. please verify manually",account_access,kyc_issue,False
+"upi payment failed but amount deducted, ref no 1325193520. its been 8 days, still not reversed",upi_payment_failed,upi_payment_failed,True
+KYC verification failinga gain and again. Aadhaar OTP not coming I am a loyal customer for 10 years.,kyc_issue,kyc_issue,True
+Agents are using abusive language over phone for pending EMI of Rs 5000. Will complani to RBI,loan_recovery_harassment,loan_recovery_harassment,True
+"UPI PIN reset not working, getting error after entering debit card details Worst experience!!",account_access,account_access,True
+Unknown device logged into my account and made 3 transactions. Need chargeback Pls help,unauthorized_transaction,unauthorized_transaction,True
+paisa kat gaya lekin payment fail dikhar aha hai. rs 1200 please check,upi_payment_failed,upi_payment_failed,True
+Settled status showing in CIBIL instead of closed. I paid full amount I am a loyal customer for 3 years.,credit_report_dispute,credit_report_dispute,True
+"your recovery agents are calling my relatives and abusing them. this is harassment, i only missed one emi kindly do the needful. also selfie verification failing, face not matching error. tried 13 times",loan_recovery_harassment,loan_recovery_harassment,True
+"name mismatch between pan and aadhaar showing in kyc, how to fix worst experience!!",kyc_issue,kyc_issue,True
+Settled status showing in CIBIL instead of closed. I paid full amount,credit_report_dispute,credit_report_dispute,True
+Want to know foreclosure charges if I close loan early. Outstanding is Rs 1200 Please resolve asap.,emi_interest_query,emi_interest_query,True
+My account was used at lunch time to send money to 6453098298. I was sleeping. Please freeze account Pls help,unauthorized_transaction,unauthorized_transaction,True
+scratch card reward not credited to wallet. offer said rs 15000 cashback already raised ticket 6267597336 but no response.,refund_cashback,refund_cashback,True
+"selfie verification failing,f ace not matching error. tried 9 times kindly do the needful.",kyc_issue,kyc_issue,True
+App crashes when I open the passbook section. Using android phone Kindly do the needful.,account_access,account_access,True
+Paisa poyi but payment failed ennu kanikkunnu. Rs 199. Please refund cheyyu,upi_payment_failed,upi_payment_failed,True
+payment stuck in pending status for 11 days. rs 2500 sent to flipkart not received by them,upi_payment_failed,upi_payment_failed,True
+"Account blocked after 7 wrong PIN attemtps, how to unblock Also wrong dpd reported to credit bureau, i paid emi on time. correct it",account_access,credit_report_dispute,False
+unknown device logged into my account and made 12 transactions. need chargeback already raised ticket 5340410185 but no response. also kyc verification failing again and again. aadhaar otp not coming,unauthorized_transaction,unauthorized_transaction,True
+Money debited from my account but local kirana says payment failed. Txn of Rs 1200 on 7/3. Please refund,upi_payment_failed,upi_payment_failed,True
+"UPI payment failed but amount deducted, ref no 7554345050. Its been 13 days, still not reversed",upi_payment_failed,upi_payment_failed,True
+Payment stuck in pending status for 7 days. Rs 9999 sent to Milma booth not received by them Worst experience!!,upi_payment_failed,upi_payment_failed,True
+payment stuck in pending status for 3 days. rs 5000 sent to swiggy not received by them very disappointed with service.,upi_payment_failed,upi_payment_failed,True
+Why is my EMI amount Rs 1200 when the app showed lower at sanction time? Explain interest calculation Kindly do the needful. Also i did not do this transaction of rs 1200. someone hacked my account. block it immediately,emi_interest_query,emi_interest_query,True
+unknown device logged into my account and made 6 transactions. need chargeback already raised ticket 7624173414 but no response.,unauthorized_transaction,unauthorized_transaction,True
+"Unknown device logged into my account and made 12 transactions. Need chargeback Please resolve asap. Also video kyc call got disconnected 12 times, account still not activated",unauthorized_transaction,unauthorized_transaction,True
+App crashes when I open the passbook section. Using android phone Kindly do the needful.,account_access,account_access,True
+"Your recovery agents are calling my relatives and abusing them. This is harassment, I only missed one EMI",loan_recovery_harassment,loan_recovery_harassment,True
+Money debited from my account but BigBasket says payment failed. Txn of Rs 450 on 17/6. Please refund,upi_payment_failed,upi_payment_failed,True
+Collection executive is calling my contacts list people. I never gave consent for this. Stop this Also kyc verification failing again and again. aadhaar otp not coming,loan_recovery_harassment,loan_recovery_harassment,True
+mere account se bina bataye Rs 2500 transfer ho gaya. fraud hua hai please help Worst experience!!,unauthorized_transaction,unauthorized_transaction,True
+unknown device logged into my account and made 8 transactions. need chargeback i am a loyal customer for 8 years.,unauthorized_transaction,unauthorized_transaction,True
+Agents are using abusive language over phone for pending EMI of Rs 1200. Will complain to RBI Very disappointed with service.,loan_recovery_harassment,loan_recovery_harassment,True
+Received OTP and then Rs 5000 debited to unknown UPI id. I never shared OTP. Fraud Customer care not responding.,unauthorized_transaction,unauthorized_transaction,True
+paisa kat gaya lekin payment fail dikha raha hai. Rs 199 please check Pls help,upi_payment_failed,upi_payment_failed,True
+Changed my phone and now app not opening my account. SIM binding failed Customer care not responding.,account_access,account_access,True
+"your recovery agents are calling my relatives and abusing them. this is harassment, i only missed one emi also paisa poyi but payment failed ennu kanikkunnu. rs 5000. please refund cheyyu",loan_recovery_harassment,loan_recovery_harassment,True
+cashback kab aayega? 5 din ho gaye Customer care not responding.,refund_cashback,refund_cashback,True
+How many EMIs remaining? Need the repayment schedule for my loan Kindly do the needful.,emi_interest_query,emi_interest_query,True
+Changed m yphone and now app not opening my account. SIM binding failed,account_access,account_access,True
+My PAN details are correct but app shows KYC rejected. Please verify manually,kyc_issue,kyc_issue,True
+"KYC pending for 8 days, cannot use wallet. Documents already uploaded Already raised ticket 8266969825 but no response.",kyc_issue,kyc_issue,True
+"slefie verification failing, face not matching error. tried 12 times",kyc_issue,kyc_issue,True
+cashback of rs 5000 promsied on kseb bill payment not credited yet please resolve asap.,refund_cashback,refund_cashback,True
+"Cannot login to app, keeps saying session expired Pls help",account_access,account_access,True
+"mobile number changed, need to update in account but app does not allow customer care not responding.",account_access,account_access,True
+"transaction failed at Swiggy counter, amount debited Rs 1200. Need reversal urgently Please resolve asap.",upi_payment_failed,upi_payment_failed,True
+Bureau shows a loan I never took from your company. Identity misuse? Customer care not responding.,credit_report_dispute,credit_report_dispute,True
+"selfie verification failing, face not matching error. tried 6 times Kindly do the needful. Also cashback of rs 5000 promised on petrol pump payment not credited yet",kyc_issue,refund_cashback,False
+"order cancelled on swiggy but refund not received after 5 days please resolve asap. also upi payment failed but amount deducted, ref no 8011417737. its been 5 days, still not reversed",refund_cashback,upi_payment_failed,False
+"Processing fee deducted was higher than mentioned in key fact statement Customer care not responding. Also transaction failed at Myntra counter, amount debited rs 2500. need reversal urgently",emi_interest_query,upi_payment_failed,False
+"Mobile number changed, need to update in account but app does not allow Very disappointed with service.",account_access,account_access,True
+"name mismatchb etween pan and aadhaar showing in kyc, how to fix kindly do the needful.",kyc_issue,kyc_issue,True
+"transaction failed at BigBasket counter, amount debited Rs 450. Need reversal urgently Already raised ticket 2845839893 but no response.",upi_payment_failed,upi_payment_failed,True
+mere account se bina bataye rs 9999 transfer ho gaya. fraud hua hai please help pls help,unauthorized_transaction,unauthorized_transaction,True
+"Cannot login to app, keeps saying session expired Worst experience!!",account_access,account_access,True
+paisa kat gaya lekin payment fail dikha raha hai. rs 15000 please check pls help,upi_payment_failed,upi_payment_failed,True
+"name mismatch between pan and aadhaar showing in kyc, how to fix",kyc_issue,kyc_issue,True
+"Name mismatch between PAN and Aadhaar showing in KYC, how to fix Customer care not responding.",kyc_issue,kyc_issue,True
+i did not do this transaction of rs 49000. someone hacked my account. block it immediately worst experience!! also recovery agent came to my office and shouted in front of colleagues. emi was only 2 days late,unauthorized_transaction,loan_recovery_harassment,False
+Refund initiated by merchant on 6/7 but not reflecting in my account,refund_cashback,refund_cashback,True
+"Name mismatch between PAN and Aadhaar showing in KYC, how to fix Customer care not responding.",kyc_issue,kyc_issue,True
+Money debited from my account but BigBasket says payment failed. Txn of Rs 5000 on 26/1. Please refund Kindly do the needful.,upi_payment_failed,upi_payment_failed,True
+"Money debited from my account but Zomato sasy payment failed. Txn of Rs 15000 on 10/7. Please refund Pls help Also returned the product to Zomato, refund status shows processed but no money",upi_payment_failed,refund_cashback,False
+My account was used at 11 pm to send money to 2335339821. I was sleeping. Please freeze account Please resolve asap.,unauthorized_transaction,unauthorized_transaction,True
+My account was used at midnight to send money to 1722201532. I was sleeping. Please freeze account Pls help,unauthorized_transaction,unauthorized_transaction,True
+"UPI PIN reset not working, getting error after entering debit card details Very disappointed with service.",account_access,account_access,True
+"selfie verification failing, face not matching error. tried 4 times very disappointed with service.",kyc_issue,kyc_issue,True
+App crashes when I open the passbook section. Using android phone Customer care not responding.,account_access,account_access,True
+"transaction failed at BigBasket counter, amount debited Rs 199. Need reversal urgently Kindly do the needful.",upi_payment_failed,upi_payment_failed,True
+Unknown device logged into my account and made 13 transactions. Need chargeback,unauthorized_transaction,unauthorized_transaction,True
+mere account se bina batyae rs 15000 transfer ho gaya. fraud hua hai please help,unauthorized_transaction,unauthorized_transaction,True
+Settled status showing in CIBIL instead of closed. I paid full amount Already raised ticket 3753187855 but no response.,credit_report_dispute,credit_report_dispute,True
+I did not do this transaction of Rs 5000. Someone hacked my account. Block it immediately Please resolve asap.,unauthorized_transaction,unauthorized_transaction,True
+can i change my emi date from 18/1 to month end? salary comes late customer care not responding.,emi_interest_query,emi_interest_query,True
+Processing fee deducted was higher than mentioned in key fact statement Customer care not responding.,emi_interest_query,emi_interest_query,True
+paisa kat gaya lekin payment fail dikha raha hai. Rs 49000 please check Please resolve asap.,upi_payment_failed,upi_payment_failed,True
+app crashes when i open the passbook section. using android phone kindly do the needful.,account_access,account_access,True
+paisa kat gaya lekin payment fail dikha raha hai. rs 9999 please check,upi_payment_failed,upi_payment_failed,True
+paisa kat gaya lekin payment fail dikha raha hai. Rs 2500 please check,upi_payment_failed,upi_payment_failed,True
+"Returned the product to Swiggy, refund status shows processed but no money Customer care not responding.",refund_cashback,refund_cashback,True
+Cashback of Rs 9999 promised on Amazon payment not credited yet Pls help,refund_cashback,refund_cashback,True
+paisa kat gaya lekin payment fail dikha raha hai. Rs 1200 please check Please resolve asap.,upi_payment_failed,upi_payment_failed,True
+"Cannot login to app, keeps saying session expired Pls help",account_access,account_access,True
+"name mismatch between pan and aadhaar showing in kyc, how to fix already raised ticket 5311321028 but no response. also scratch card reward not credited to wallet. offer said rs 15000 cashback",kyc_issue,kyc_issue,True
+refund initiated by merchant on 27/2 but not reflecting in my account already raised ticket 6334919041 but no response.,refund_cashback,refund_cashback,True
+"UPI payment failed but amount deducted, ref no 3429925733. Its been 3 days, still not reversed Worst experience!!",upi_payment_failed,upi_payment_failed,True
+"transaction failed at lulu mall counter, amount debited rs 49000. need reversal urgently very disappointed with service.",upi_payment_failed,upi_payment_failed,True
+"upi payment failed but amount deducted, ref no 6045584757. its been 12 days, still not reversed",upi_payment_failed,upi_payment_failed,True
+Loan closed on 18/6 but credit report still shows active. Score dropped Customer care not responding.,credit_report_dispute,credit_report_dispute,True
+Money debited from my account but Swiggy says payment failed. Txn of Rs 2500 on 25/7. Please refund Already raised ticket 4289844916 but no response.,upi_payment_failed,upi_payment_failed,True
+"Account blocked after 9 wrong PIN attempts, how to unblock Pls help",account_access,account_access,True
+processing fee deducted was higher than mentioned in key fact statement customer care not responding.,emi_interest_query,emi_interest_query,True
+"UPI payment failed but amount deducted, ref no 3534087098. Its been 3 days, still not reversed Already raised ticket 3534087098 but no response.",upi_payment_failed,upi_payment_failed,True
+scratch card reward not credited to wallet. offer said rs 49000 cashback already raised ticket 4392471218 but no response.,refund_cashback,refund_cashback,True
+Refund initiated by merchant on 3/5 but not reflecting in my account Very disappointed with service.,refund_cashback,refund_cashback,True
+Why is my EMI amount Rs 450 when the app showed lower at sanction time? Explain interest calculation Very disappointed with service.,emi_interest_query,emi_interest_query,True
+"Returned the product to Amazon, refund status shows processed but no money Already raised ticket 5189833285 but no response. Also upi payment failed but amount deducted, ref no 5189833285. its been 7 days, still not reversed",refund_cashback,refund_cashback,True
+Collection executive is calling my contacts list people. I never gave consent for this. Stop this Very disappointed with service.,loan_recovery_harassment,loan_recovery_harassment,True
+"Video KYC call got disconnected 8 times, account still not activated Pls help",kyc_issue,kyc_issue,True
+Can I change my EMI date from 3/6 to month end? salary comes late,loan_recovery_harassment,emi_interest_query,False
+i did not do this transaction of rs 2500. someone hacked my account. block it immediately kindly do the needful.,unauthorized_transaction,unauthorized_transaction,True
+"Returned the product to IRCTC, refund status shows processed but no money Pls help Also selfie verification failing, face not matching error. tried 8 times",refund_cashback,refund_cashback,True
+App crashes when I open the passbook section. Using android phone Customer care not responding.,account_access,account_access,True
+Payment stuck in pending status for 12 adys. Rs 9999 sent to IRCTC not received by them Worst experience!!,upi_payment_failed,upi_payment_failed,True
+interest rate charged is different from what was told. please share loan statement already raised ticket 6692290482 but no response.,emi_interest_query,emi_interest_query,True
+Cashback of Rs 15000 promised on Flipkart payment not credited yet Very disappointed with service.,refund_cashback,refund_cashback,True
+"kyc pending for 3 days, cannot use wallet. documents already uploaded",kyc_issue,kyc_issue,True
+how many emis remaining? need the repayment schedule for my loan i am a loyal customer for 9 yeasr.,emi_interest_query,emi_interest_query,True
+paisa kat gaya lekin payment fail dikha raha hai. Rs 15000 please check,upi_payment_failed,upi_payment_failed,True
+My CIBIL shows overdue for a loan I already closed. Please send closure update to bureau Kindly do the needful.,credit_report_dispute,credit_report_dispute,True
+processing fee deducted was higher than mentioned in key fact statement please resolve asap.,emi_interest_query,emi_interest_query,True
+"UPI payment failed but amount deducted, ref no 4936223829. Its been 13 days, still not reversed Pls help",upi_payment_failed,upi_payment_failed,True
+Refund initiated by merchant on 25/2 but not reflecting in my account,refund_cashback,refund_cashback,True
+"transaction failed at bigbasket counter, amount debited rs 1200. need reversal urgently already raised ticket 1760447754 but no response. also name mismatch between pan and aadhaar showing in kyc, how to fix",upi_payment_failed,kyc_issue,False
+my pan details are correct but app shows kyc rejected. please verify manually i am a loyal customer for 2 years. also interest rate charged is differetn from what was told. please share loan statement,kyc_issue,kyc_issue,True
+paisa poyi but payment failed ennu kanikkunnu. rs 2500. please refund cheyyu i am a loyal customer for 7 years.,upi_payment_failed,upi_payment_failed,True
+Order cancelled on Swiggy but refund not received after 6 days Please resolve asap.,refund_cashback,refund_cashback,True
+My CIBIL shows overdue for a loan I already closed. Please send closure update to bureau Already raised ticket 4983778317 but no response.,credit_report_dispute,credit_report_dispute,True
+"selfie verification failing, face not matching error. tried 5 times Customer care not responding. Also transaction failed at local kirana counter, amount debited rs 9999. need reversal urgently",kyc_issue,kyc_issue,True
+interest rate charged is different from what was told. please share loan statement,emi_interest_query,emi_interest_query,True
+"got a call from fake customer care, they asked me to scan qr and rs 2500 gone kindly do the needful.",unauthorized_transaction,unauthorized_transaction,True
+"NOC not received after full repyament, credit score affected Please resolve asap.",credit_report_dispute,credit_report_dispute,True
+"Video KYC call got disconnected 3 times, account still not activated",kyc_issue,kyc_issue,True
+want to know foreclosure charges if i close loan early. outstanding is rs 199 very disappointed with service.,emi_interest_query,emi_interest_query,True
+mere account se bina bataye Rs 15000 transfer ho gaya. fraud hua hai please help Already raised ticket 7743315163 but no response.,unauthorized_transaction,unauthorized_transaction,True
+my pan details are correct but app shows kyc rejected. please verify manually pls help,kyc_issue,kyc_issue,True
+"settled status showing in cibil instead of closed. i paid full amount also video kyc call got disconnected 4 times, account still not activated",credit_report_dispute,kyc_issue,False
+received otp and then rs 199 debited to unknown upi id. i never shared otp. fraud worst experience!!,unauthorized_transaction,unauthorized_transaction,True
+scratch card reward not credited to wallet. offer said rs 15000 cashback customer care not responding.,refund_cashback,refund_cashback,True
+"selfie verification failing, face not matching error. tried 8 times very disappointed with service.",kyc_issue,kyc_issue,True
+"Returned the product to KSEB bill, refund status shows processed but no money Kindly do the needful.",refund_cashback,refund_cashback,True
+scratch card reward not credited to wallet. offer said rs 5000 cashback i am a loyal customer for 9 years.,refund_cashback,refund_cashback,True
+cashback kab aayega? 14 din ho gaye,refund_cashback,refund_cashback,True
+Payment stuck in pending status for 13 days. Rs 9999 sent to Myntra not received by them Pls help,kyc_issue,upi_payment_failed,False
+Unknown device logged into my account and made 13 transactions. Need chargeback Customer care not respondign.,unauthorized_transaction,unauthorized_transaction,True
+KYC verification failing again and again. Aadhaar OTP not coming Already raised ticket 4238818045 but no response.,kyc_issue,kyc_issue,True
+"transaction failed at amazon counter, amount debited rs 5000. need reversal urgently",upi_payment_failed,upi_payment_failed,True
+"Refund initiated by merchant on 17/7 but not reflecting in my account Already raised ticket 1467571821 but no response. Also account blocked after 10 wrong pin attempts, how to unblock",refund_cashback,refund_cashback,True
+"Cannot login to app, keeps saying session expired",emi_interest_query,account_access,False
+"Payment stuck in pending status for 14 days. Rs 9999 sent to Flipkart not received by them Pls help Also cannot login to app, keeps saying session expired",upi_payment_failed,upi_payment_failed,True
+"Cannot login to app, keeps saying session expired Please resolve asap.",account_access,account_access,True
+cashback kab aayega? 14 din ho gaye please resolve asap.,refund_cashback,refund_cashback,True
+my account was used at lunch time to send money to 8139837353. i was sleeping. please freeze account very disappointed with service. also how many emis remaining? need the repayment schedule for my loan,unauthorized_transaction,emi_interest_query,False
+Loan closed on 14/9 but credit report still shows active. Score dropped Very disappointed with service.,credit_report_dispute,credit_report_dispute,True
+want to know foreclosure charges if i close loan early. outstanding is rs 9999 please resolve asap.,emi_interest_query,emi_interest_query,True
+"Video KYC call got disconnected 8 times, account still not activated",kyc_issue,kyc_issue,True
+Paisa poyi but payment failed ennu kanikkunnu. Rs 199. Please refund cheyyu Already raised ticket 5585939983 but no response.,upi_payment_failed,upi_payment_failed,True
+"paisa poyi but payment failed ennu kanikkunnu. rs 2500. please refund cheyyu already raised ticket 6081814221 but no response. also selfie verification failing, face not matching error. tried 2 times",upi_payment_failed,upi_payment_failed,True
+My PAN details are correct but app shows KYC rejected. Please verify manually Customer care not responding.,kyc_issue,kyc_issue,True
+"upi pin reset not working, getting error after entering debit card details already raised ticket 5720679969 but no response.",account_access,account_access,True
+"video kyc call got disconnected 5 times, account still not activated",kyc_issue,kyc_issue,True
+paisa kat gaya lekin payment fail dikha raha hai. rs 2500 please check pls help,account_access,upi_payment_failed,False
+settled status showing in cibil instead of closed. i paid full amount kindly do the needful.,credit_report_dispute,credit_report_dispute,True
+My account was used at midnight to send money to 5755466886. I was sleeping. Please freeze account Already raised ticket 5755466886 but no response.,credit_report_dispute,unauthorized_transaction,False
+paisa kat gaya lekin payment fail dikha raha hai. Rs 49000 please check I am a loyal customer for 12 years.,upi_payment_failed,upi_payment_failed,True
+"KYC pending for 12 days, cannot use wallet. Documents already uploaded Kindly do the needful.",kyc_issue,kyc_issue,True
+"Name mismatch between PAN and Aadhaar showing in KYC, how to fix Very disappointed with service.",kyc_issue,kyc_issue,True
+Collection executive is calling my contacts list people. I never gave consent for this. Stop this Please resolve asap.,loan_recovery_harassment,loan_recovery_harassment,True
+Why is my EMI amount Rs 9999 when the app showed lower at sanction time? Explain interest calculation Pls help,emi_interest_query,emi_interest_query,True
+Can I change my EMI date from 8/7 to month end? salary comes late Very disappointed with service. Also received otp and then rs 199 debited to unknown upi id. i never shared otp. fraud,emi_interest_query,unauthorized_transaction,False
+"Name mismatch between PAN and Aadhaar showing in KYC, how to fix I am a loyal customer for 4 years.",kyc_issue,kyc_issue,True
+mere account se bina bataye Rs 5000 transfer ho gaya. fraud hua hai please help I am a loyal customer for 6 years.,unauthorized_transaction,unauthorized_transaction,True
+mere account se bina bataye Rs 2500 transfer ho gaya. fraud hua hai please help I am a loyal customer for 3 years.,unauthorized_transaction,unauthorized_transaction,True
+"transaction failed at milma booth counter, amount debited rs 199. need reversal urgently worst experience!!",upi_payment_failed,upi_payment_failed,True
+Money debited from my account but Amazon says payment failed. Txn of Rs 1200 on 1/2. Please refund Kindly do the needful.,upi_payment_failed,upi_payment_failed,True
+Cashback of Rs 49000 promised on IRCTC payment not credited yet Pls help,refund_cashback,refund_cashback,True
+Processing fee deducted was higher than mentioned in key fact statement,emi_interest_query,emi_interest_query,True
+Changed my phone and now app not opening my account. SIM binding failed Kindly do the needful.,account_access,account_access,True
+Order cancelled on IRCTC but refund not received after 11 days Worst experience!!,refund_cashback,refund_cashback,True
+can i change my emi date from 3/3 to month end? salary comes late,emi_interest_query,emi_interest_query,True
+Money debited from my account but KSEB bill says payment failed. Txn of Rs 2500 on 10/3. Please refund I am a loyal customer for 7 years.,upi_payment_failed,upi_payment_failed,True
+"upi payment failed but amount deducted, ref no 4849460104. its been 6 days, still not reversed worst experience!! also how many emis remaining? need the repayment schedule for my loan",upi_payment_failed,emi_interest_query,False
+"Account blocked after 2 wrong PIN attempts, how to unblock I am a loyal customer for 2 years.",account_access,account_access,True
+scratch card reward not credited to wallet. offer said rs 49000 cashback worst experience!!,refund_cashback,refund_cashback,True
+"upi payment failed but amount deducted, ref no 8998200297. its been 13 days, still not reversed customer care not responding.",upi_payment_failed,upi_payment_failed,True
+Want to know foreclosure charges if I close loan early. Outstanding is Rs 5000 I am a loyal customer for 12 years.,emi_interest_query,emi_interest_query,True
+paisa kat gaya lekin payment fail dikha raha hai. rs 9999 please check,upi_payment_failed,upi_payment_failed,True
+"noc not received after full repayment, credit score affected already raised ticket 6426366404 but no response.",credit_report_dispute,credit_report_dispute,True
+"KYC pending for 11 days, cannot use wallet. Documents already uploaded I am a loyal customer for 11 years. Also order cancelled on local kirana but refund not received after 11 days",kyc_issue,kyc_issue,True
+Money debited from my account but local kirana says payment failed. Txn of Rs 15000 on 14/9. Please refund,kyc_issue,upi_payment_failed,False
+cashback kab aayega? 3 din ho gaye,refund_cashback,refund_cashback,True
+"KYC pending for 7 days, cannot use wallet. Documents already uploaded Please resolve asap.",kyc_issue,kyc_issue,True
+"UPI payment failed but amount deducted, ref no 8325384858. Its been 13 days, still not reversed Pls help",upi_payment_failed,upi_payment_failed,True
+money debited from my account but petrol pump says payment failed. txn of rs 5000 on 20/6. please refund also processing fee deducted was higher than mentioned in key fact statement,upi_payment_failed,upi_payment_failed,True
+"UPI PIN reset not working, getting error after entering debit card details",account_access,account_access,True
+cashback kab aayega? 13 din ho gaye Worst experience!!,refund_cashback,refund_cashback,True
+Agents are using abusive language over phone for pending EMI of Rs 450. Will complain to RBI I am a loyal customer for 5 years.,loan_recovery_harassment,loan_recovery_harassment,True
+Getting threatening calls from collection team at 6 am. They said they will post my photo online Already raised ticket 5280279061 but no response.,loan_recovery_harassment,loan_recovery_harassment,True
+"upi payment failed but amount deducted, ref no 6924033629. its been 10 days, still not reversed worst experience!!",upi_payment_failed,upi_payment_failed,True
+KYC verification failing again and again. Aadhaar OTP not coming Worst experience!!,kyc_issue,kyc_issue,True
+Order cancelled on IRCTC but refund not received after 11 days,refund_cashback,refund_cashback,True
+"KYC pending for 12 days, cannot use wallet. Documents already uploaded Pls help",kyc_issue,kyc_issue,True
+Scratch card reward not credited to wallet. offer said Rs 49000 cashback I am a loyal customer for 9 years.,refund_cashback,refund_cashback,True
+"selfie verification failing, face not matching error. tried 7 times i am a loyal customer for 7 years.",kyc_issue,kyc_issue,True
+Scratch card reward not credited to wallet. offer said Rs 1200 cashback Worst experience!!,refund_cashback,refund_cashback,True
+settled status showing in cibil instead of closed. i paid full amount very disappointed with service.,credit_report_dispute,credit_report_dispute,True
+refund initiated by merchant on 22/4 but not reflecting in my account,refund_cashback,refund_cashback,True
+scratch card reward not credited to wallet. offer said rs 49000 cashback,refund_cashback,refund_cashback,True
+"KYC pending for 14 days, cannot use wallet. Documents already uploaded",kyc_issue,kyc_issue,True
+"got a call from fake customer care, they asked me to scan qr and rs 49000 gone customer care not responding.",unauthorized_transaction,unauthorized_transaction,True
+"UPI PIN reset not working, getting error after entering debit card details Please resolve asap.",account_access,account_access,True
+my pan details are correct but app shows kyc rejected .please verify manually already raised ticket 4412465702 but no response.,kyc_issue,kyc_issue,True
+"mobile number changed, need to update in account but app does not allow please resolve asap.",credit_report_dispute,account_access,False
+want to know foreclosure charges if i close loan early. outstanding is rs 2500 worst experience!!,emi_interest_query,emi_interest_query,True
+gAents are using abusive language over phone for pending EMI of Rs 2500. Will complain to RBI Worst experience!!,loan_recovery_harassment,loan_recovery_harassment,True
+My PAN details are correct but app shows KYC rejected. Please verify manually,kyc_issue,kyc_issue,True
+Can I change my EMI date from 14/9 to month end? salary comes late Customer care not responding.,emi_interest_query,emi_interest_query,True
+"Cashback of Rs 2500 promised on Myntra payment not credited yet Customer care not responding. Also transaction failed at Myntra counter, amount debited rs 2500. need reversal urgently",refund_cashback,refund_cashback,True
+my account was used at midnight to send money to 7127089683. i was sleeping. please freeze account,unauthorized_transaction,unauthorized_transaction,True
+cashback kab aayega? 12 din ho gaye Already raised ticket 1650489790 but no response. Also my cibil shows overdue for a loan i already closed. please send closure update to bureau,refund_cashback,credit_report_dispute,False
+refund initiated by merchant on 7/2 but ont reflecting in my account,refund_cashback,refund_cashback,True
+paisa kat gaya lekin payment fail dikha raha hai. Rs 1200 please check Customer care not responding.,upi_payment_failed,upi_payment_failed,True
+"video kyc call got disconnected 6 times, account still not activated",kyc_issue,kyc_issue,True
+"wrong dpd reported to credit bureau, i paid emi on time. correct it worst experience!!",credit_report_dispute,credit_report_dispute,True
+Bureau shows a loan I never took from your company. Identity misuse? I am a loyal customer for 8 years.,credit_report_dispute,credit_report_dispute,True
+"Returned the product to Flipkart, refund status shows processed but no money Very disappointed with service.",refund_cashback,refund_cashback,True
+"kyc pending for 6 days, cannot use wallet. documents already uploaded worst experience!!",kyc_issue,kyc_issue,True
+paisa kat gaya lekin payment fail dikha raha hai. Rs 5000 please check,upi_payment_failed,upi_payment_failed,True
+interest rate charged is different from what was told. please share loan statement kindly do the needful.,emi_interest_query,emi_interest_query,True
+Want to know foreclosure charges if I close loan early. Outstanding is Rs 9999 Already raised ticket 6144122887 but no response.,emi_interest_query,emi_interest_query,True
+"Cannot login to app, keeps saying session expired Kindly do the needful.",account_access,account_access,True
+kyc verification failing again and again. aadhaar otp not coming,kyc_issue,kyc_issue,True
+Paisa poyi but payment failed ennu kanikkunnu. Rs 5000. Please refund cheyyu,upi_payment_failed,upi_payment_failed,True
+Money debited from my account but Flipkart says payment failed. Txn of Rs 2500 on 1/1. Please refund Pls help,upi_payment_failed,upi_payment_failed,True
+"account blocked after 4 wrong pin attempts, how to unblock i am a loyal customer for 4 years.",account_access,account_access,True
+my cibil shows overdue for a loan i already closed. please send closure update to bureau,credit_report_dispute,credit_report_dispute,True
+"upi payment failed but amount deducted, ref no 7863836452. its been 12 days, still not reversed kindly do the needful.",upi_payment_failed,upi_payment_failed,True
+"video kyc call got disconnected 9 times, account still not activated already raised ticket 1619150541 but no response.",kyc_issue,kyc_issue,True
+"KYC pending for 6 days, cannot use wallet. Documents already uploaded Worst experience!!",kyc_issue,kyc_issue,True
+cashback kab aayega? 10 din ho gaye I am a loyal customer for 10 years.,refund_cashback,refund_cashback,True
+"UPI payment failed but amount deducted, ref no 1508459985. Its been 2 days, still not reversed Worst experience!!",upi_payment_failed,upi_payment_failed,True
+paisa kat gaya lekin payment fail dikha raha hai. Rs 1200 please check Kindly do the needful.,upi_payment_failed,upi_payment_failed,True
+Refund initiated by merchant on 5/11 but not reflecting in my account Kindly do the needful.,refund_cashback,refund_cashback,True
+why is my emi amount rs 450 when the app showed lower at sanction time? explain interest calculation,emi_interest_query,emi_interest_query,True
+My PAN details are correct but app shows KYC rejected. Please verify manually Very disappointed with service.,kyc_issue,kyc_issue,True
+Recovery agent came to my office and shouted in front of colleagues. EMI was only 7 days late Pls help,loan_recovery_harassment,loan_recovery_harassment,True
+cashback kab aayega? 2 din ho gaye i am a loyal customer for 2 eyars.,refund_cashback,refund_cashback,True
+Payment stuck in pending status for 10 days. Rs 199 sent to BigBasket not received by them,upi_payment_failed,upi_payment_failed,True
+"loan wale log baar baar call karke dhamki de rahe hain, family ko bhi call kiya",loan_recovery_harassment,loan_recovery_harassment,True
+"upi pin reset not working, getting error after entering debit card details already raised ticket 4582106445 but no response.",account_access,account_access,True
+Changed my phone and now app not opening my account. SIM binding failed,account_access,account_access,True
+"Got a call from fake customer care, they asked me to scan QR and Rs 15000 gone",unauthorized_transaction,unauthorized_transaction,True
+My PAN details are correct but app shows KYC rejected. Please verify manually Very disappointed with service.,kyc_issue,kyc_issue,True
+Received OTP and then Rs 199 debited to unknown UPI id. I never shared OTP. Fraud I am a loyal customer for 7 years.,kyc_issue,unauthorized_transaction,False
+Processing fee deducted was higher than mentioned in key fact statement,emi_interest_query,emi_interest_query,True
+"upi payment failed but amount deducted, ref no 1451479535. its been 13 days, still not reversed",upi_payment_failed,upi_payment_failed,True
+"KYC pending for 12 days, cannot use wallet. Dcouments already uploaded",kyc_issue,kyc_issue,True
+kyc verification failing again and again. aadhaar otp not coming i am a loyal customer for 11 years.,kyc_issue,kyc_issue,True
+my pan details are correct but app shows kyc rejected. please verify manually please resolve asap.,kyc_issue,kyc_issue,True
+"Returned the product to KSEB bill, refund status shows processed but no money I am a loyal customer for 9 years.",refund_cashback,refund_cashback,True
+"Your recovery agents are calling my relatives and abusing them. This is harassment, I only missed one EMI Very disappointed with service.",loan_recovery_harassment,loan_recovery_harassment,True
+Paisa poyi but payment failed ennu kanikkunnu .Rs 199. Please refund cheyyu I am a loyal customer for 12 years.,upi_payment_failed,upi_payment_failed,True
+Getting threatening calls from collection team at midnight. They said they will post my photo online,loan_recovery_harassment,loan_recovery_harassment,True
+"wrong dpd reported to credit bureau, i paid emi on time. correct it",credit_report_dispute,credit_report_dispute,True
+"upi pin reset not working, getting error after entering debit card details customer care not responding.",account_access,account_access,True
+paisa kat gaya lekin payment fail dikha raha hai. Rs 450 please check Please resolve asap.,upi_payment_failed,upi_payment_failed,True
+can i change my emi date from 10/4 to month end? salary comes late very disappointed with service.,emi_interest_query,emi_interest_query,True
+how many emis remaining? need the repayment schedule for my loan,emi_interest_query,emi_interest_query,True
+"name mismatch between pan and aadhaar showing in kyc, how to fix already raised ticket 1481959395 but no response.",loan_recovery_harassment,kyc_issue,False
+Money debited from my account but Swiggy says payment failed. Txn of Rs 199 on 9/4. Please refund Pls help,upi_payment_failed,upi_payment_failed,True
+"loan wale log baar baar call karke dhamki de rahe hain, family ko bhi call kiya Please resolve asap.",loan_recovery_harassment,loan_recovery_harassment,True
+Can I change my EMI date from 20/11 to month end? salary comes late Kindly do the needful.,emi_interest_query,emi_interest_query,True
+Cashback of Rs 199 promised on petrol pump payment not credited yet Already raised ticket 7712101330 but no response.,refund_cashback,refund_cashback,True
+"UPI PIN reset not working, getting error after entering debit card details Pls help",account_access,account_access,True
+Interest rate charged is different from what was told. Please share loan statement I am a loyal customer for 7 years.,emi_interest_query,emi_interest_query,True
+paisa kat gaya lekin payment fail dikha raha hai. rs 199 please check kindly do the needful.,upi_payment_failed,upi_payment_failed,True
+"UPI PIN reset not working, getting error after entering debit card details Already raised ticket 6148120256 but no response.",account_access,account_access,True
+Paisa poyi but payment failed ennu kanikkunnu. Rs 5000. Please refund cheyyu Pls help,upi_payment_failed,upi_payment_failed,True
+Agents are using abusive language over phone for pending EMI of Rs 5000. Will complain to RBI Already raised ticket 5883704421 but no response.,loan_recovery_harassment,loan_recovery_harassment,True
+payment stuck in pending status for 5 days. rs 9999 sent to swiggy not received by them very disappointed with service.,upi_payment_failed,upi_payment_failed,True
+Unknown device logged into my account and made 12 transactions. Need chargeback Already raised ticket 8083345798 but no response.,unauthorized_transaction,unauthorized_transaction,True
+"name mismatch between pan and aadhaar showing in kyc, how to fix",unauthorized_transaction,kyc_issue,False
+Want to know foreclosure charges if I close loan early. Outstanding is Rs 2500,emi_interest_query,emi_interest_query,True
+paisa kat gaya lekin payment fail dikha raha hai. rs 199 please check please resolve asap.,upi_payment_failed,upi_payment_failed,True
+Paisa poyi but payment failed ennu kanikkunnu. Rs 450. Please refund cheyyu Pls help,upi_payment_failed,upi_payment_failed,True
+settled status showing in cibil instead of closed. i paid full amount please resolve asap.,credit_report_dispute,credit_report_dispute,True
+Refund initiated by merchant on 14/1 but not reflecting in my account Already raised ticket 6500332811 but no response.,refund_cashback,refund_cashback,True
+"Got a cal lfrom fake customer care, they asked me to scan QR and Rs 199 gone",unauthorized_transaction,unauthorized_transaction,True
+I did not do this transaction of Rs 15000. Someone hacked my accoutn. Block it immediately Please resolve asap.,unauthorized_transaction,unauthorized_transaction,True
+"Cannot login to app, keeps saying session expired I am a loyal customer for 7 years.",account_access,account_access,True
+Received OTP and then Rs 199 debited to unknown UPI id. I never shared OTP. Fraud Kindly do the needful. Also paisa kat gaya lekin payment fail dikha raha hai. rs 199 please check,unauthorized_transaction,unauthorized_transaction,True
+"your recovery agents are calling my relatives and abusing them. this is harassment, i only missed one emi kindly do the needful.",loan_recovery_harassment,loan_recovery_harassment,True
+"Video KYC call got disconnected 7 times, account still not activated Also unknown device logged into my account and made 7 transactions. need chargeback",kyc_issue,kyc_issue,True
+Unknown device logged into my account and made 11 transactions. Need chargeback Pls help,unauthorized_transaction,unauthorized_transaction,True
+"KYC pending for 8 days, cannto use wallet. Documents already uploaded",kyc_issue,kyc_issue,True
+"Video KYC call got disconnected 8 times, account still not activated Customer care not responding.",kyc_issue,kyc_issue,True
+Order cancelled on Myntra but refund not receievd after 7 days,refund_cashback,refund_cashback,True
+"upi payment failed but amount deducted, ref no 3393489005. its been 12 days, still not reversed",upi_payment_failed,upi_payment_failed,True
+"UPI payment failed but amount deducted, ref no 2846648090. Its been 10 days, still not reversed Kindly do the needful.",upi_payment_failed,upi_payment_failed,True
+"noc not received after full repayment, credit score affected",credit_report_dispute,credit_report_dispute,True
+Unknown device logged into my account and made 14 transactions. Need chargeback Worst experience!!,unauthorized_transaction,unauthorized_transaction,True
+how many emis remaining? need the repayment schedule for my loan,emi_interest_query,emi_interest_query,True
+"UPI payment failed but amount deducted, ref no 5252242986. Its been 10 days, still not reveresd Kindly do the needful.",upi_payment_failed,upi_payment_failed,True
+Unknown device loggde into my account and made 2 transactions. Need chargeback,unauthorized_transaction,unauthorized_transaction,True
+Interest rate charged is different from what was told. Please share loan statement Very disappointed with service.,emi_interest_query,emi_interest_query,True
+Payment stuck in pending status for 8 days. Rs 199 sent to Zomato not received by them Already raised ticket 5530920720 but no response.,upi_payment_failed,upi_payment_failed,True
+mere account se bina bataye Rs 1200 transfer ho gaya. fraud hua hai please help Worst experience!!,unauthorized_transaction,unauthorized_transaction,True
+"UPI payment failed but amount deducted, ref no 6841438169. Its been 2 days, still not reversed Please resolve asap.",upi_payment_failed,upi_payment_failed,True
+"Cannot login to app, keeps saying session expired Customer care not responding.",account_access,account_access,True
+paisa kat gaya lekin payment fail dikha raha hai. rs 199 please check kindly do the needful.,upi_payment_failed,upi_payment_failed,True
+"UPI PIN reset not working, getting error after entering debit card details Also i did not do this transaction of rs 450. someone hacked my account. block it immediately",account_access,unauthorized_transaction,False
+Recovery agent came to my office and shouted in front of colleagues. EMI was only 10 days late Pls help,loan_recovery_harassment,loan_recovery_harassment,True
+"upi pin reset not working, getting error after entering debit card details i am a loyal customer for 10 years. also recovery agent came to my office and shouted in front of colleagues. emi was only 10 days late",account_access,loan_recovery_harassment,False
+recovery agent came to my office and shouted in front of colleagues. emi was only 8 days late already raised ticket 7425930078 but no response. also refund initiated by merchant on 27/2 but not reflecting in my account,loan_recovery_harassment,loan_recovery_harassment,True
+cashback kab aayega? 8 din ho gaye Very disappointed with service.,unauthorized_transaction,refund_cashback,False
+"Account blocked after 13 wrong PIN attempts, how to unblock",account_access,account_access,True
+Received OTP and then Rs 450 debited to unknown UPI id. I never shared OTP. Fraud Very disappointed with service.,unauthorized_transaction,unauthorized_transaction,True
+"NOC not received after full repayment, credit score affected Already raised ticket 5309888328 but no response.",credit_report_dispute,credit_report_dispute,True
+Can I change my EMI date from 17/1 to month end? salary comes late Customer care not responding.,emi_interest_query,emi_interest_query,True
+Scratch card reward not credited to wallet. offer said Rs 15000 cashback I am a loyal customer for 4 years.,refund_cashback,refund_cashback,True
+Scratch card reward not credited to wallet. offer said Rs 450 cashback Please resolve asap.,refund_cashback,refund_cashback,True
+"cannot login to app, keeps saying session expired",loan_recovery_harassment,account_access,False
+cashback kab aayega? 2 din ho gaye Pls help,refund_cashback,refund_cashback,True
+Interest rate charged is different from what was told. Please share loan statement,kyc_issue,emi_interest_query,False
+Money debited from my account but KSEB bill says payment failed. Txn of Rs 2500 on 4/11. Please refund I am a loyal customer for 11 years.,upi_payment_failed,upi_payment_failed,True
+Collection executive is calling my contacts list people. I never gave consent for this. Stop this Worst experience!!,loan_recovery_harassment,loan_recovery_harassment,True
+"Got a call from fake customer care, they asked me to scan QR and Rs 450 gone Already raised ticket 1620309696 but no response.",unauthorized_transaction,unauthorized_transaction,True
+"Name mismatch between PAN and Aadhaar showing in KYC,h ow to fix Already raised ticket 5671706001 but no response.",kyc_issue,kyc_issue,True
+"selfie verification failing, face not matching error. tried 6 times Very disappointed with service.",kyc_issue,kyc_issue,True
+"transaction failed at myntra counter, amount debited rs 1200. need reversal urgently please resolve asap.",upi_payment_failed,upi_payment_failed,True
+Why is my EMI amount Rs 9999 when the app showed lower at sanction time? Explain interest calculation Kindly do the needful.,emi_interest_query,emi_interest_query,True
+Order cancelled on Lulu Mall but refund not received after 7 days,refund_cashback,refund_cashback,True
+"Returned the product to local kirana, refund status shows processed but no money",refund_cashback,refund_cashback,True
+"transaction failed at Flipkart counter, amount debited Rs 15000. Need reversal urgently Customer care not responding.",upi_payment_failed,upi_payment_failed,True
+How many EMIs remaining? Need the repayment schedule for my loan Very disappointed with service.,emi_interest_query,emi_interest_query,True
+Interest rate charged is different from what was told. Please share loan statement Customer care not responding.,emi_interest_query,emi_interest_query,True
+Why is my EMI amount Rs 5000 when the app showed lower at sanction time? Explain interest calculation Already raised ticket 8480600309 but no response. Also cashback kab aayega? 14 din ho gaye,emi_interest_query,emi_interest_query,True
+"transaction failed at Zomato counter, amount debited Rs 5000. Need reversal urgently Please resolve asap.",upi_payment_failed,upi_payment_failed,True
+"Name mismatch between PAN nad Aadhaar showing in KYC, how to fix Already raised ticket 5433199320 but no response. Also your recovery agents are calling my relatives and abusing them. this is harassment, i only missed one emi",kyc_issue,loan_recovery_harassment,False
+want to know foreclosure charges if i close loan early. outstanding is rs 1200 kindly do the needful.,emi_interest_query,emi_interest_query,True
+cashback kab aayega?2  din ho gaye Worst experience!!,refund_cashback,refund_cashback,True
+paisa kat gaya lekin payment fail dikha raha hai. Rs 9999 please check Already raised ticket 2305222766 but no response.,upi_payment_failed,upi_payment_failed,True
+interest rate charged is different from what was told. please share loan statement pls help,emi_interest_query,emi_interest_query,True
+want to know foreclosure charges if i close loan early. outstanding is rs 2500 also my account was used at 6 am to send money to 7222323136. i was sleeping. please freeze account,emi_interest_query,emi_interest_query,True
+"transaction failed at local kirana counter, amount debited Rs 450. Need reversal urgently",upi_payment_failed,upi_payment_failed,True
+"Returned the product to Amazon, refund status shows processed but no money",refund_cashback,refund_cashback,True
+"Account blocked after 7 wrong PIN attempts, how to unblock Customer care not responding.",account_access,account_access,True
+cashback kab aayega? 4 din ho gaye Very disappointed with service.,refund_cashback,refund_cashback,True
+Paisa poyi but payment failed ennu kanikkunnu. Rs 9999. Please refund cheyyu Please resolve asap. Also received otp and then rs 9999 debited to unknown upi id. i never shared otp. fraud,upi_payment_failed,upi_payment_failed,True
+"kyc pending for 12 days, cannot use wallet. documents already uploaded customer care not responding.",kyc_issue,kyc_issue,True
+i did not do this transaction of rs 5000. someone hacked my account. block it immediately kindly do the needful.,unauthorized_transaction,unauthorized_transaction,True
+paisa kat gaya lekin payment fail dikha raha hai. Rs 15000 please check Customer care not responding.,upi_payment_failed,upi_payment_failed,True
+Agents are using abusive language over phone for pending EMI of Rs 9999. Will complain to RBI Very disappointed with service.,loan_recovery_harassment,loan_recovery_harassment,True
+settled status showing in cibil instead of closed. i paid full amountc ustomer care not responding.,credit_report_dispute,credit_report_dispute,True
+"UPI PIN reset not working, getting error after entering debit card details Worst experience!!",account_access,account_access,True
+paisa kat gaya lekin payment fail dikha raha hai. Rs 1200 pleas echeck Very disappointed with service. Also changed my phone and now app not opening my account. sim binding failed,upi_payment_failed,account_access,False
+interest rate charged is different from what was told. please share loan statement please resolve asap.,emi_interest_query,emi_interest_query,True
+procsesing fee deducted was higher than mentioned in key fact statement customer care not responding.,emi_interest_query,emi_interest_query,True
+"kyc pending for 12 days, cannot use wallet. documents already uploaded pls help",kyc_issue,kyc_issue,True
+"Account blocked after 10 wrong PIN attempts, how to unblock Already raised ticket 1496636395 but no response.",account_access,account_access,True
+collection executive is calling my contacts list people. i never gave consent for this. stop this very disappointed with service.,loan_recovery_harassment,loan_recovery_harassment,True
+mere account se bina bataye Rs 5000 transfer ho gaya. fraud hua hai please help Already raised ticket 6657273935 but no response.,unauthorized_transaction,unauthorized_transaction,True
+scratch card reward not credited to wallet. offer said rs 49000 cashback customer care not responding.,refund_cashback,refund_cashback,True
+"kyc pending for 3 days, cannot use wallet. documents already uploaded",kyc_issue,kyc_issue,True
+paisa poyi but payment failed ennu kanikkunnu. rs 1200. please refund cheyyu already raised ticket 6516081195 but no response.,upi_payment_failed,upi_payment_failed,True
+"selfie verification failing, face not matching error. tried 9 times Pls help",kyc_issue,kyc_issue,True
+My account was used at 6 am to send money to 4002268867. I was sleeping. Please freeze account Already raised ticket 4002268867 but no response.,unauthorized_transaction,unauthorized_transaction,True
+Id id not do this transaction of Rs 2500. Someone hacked my account. Block it immediately Pls help,unauthorized_transaction,unauthorized_transaction,True
+"transaction failed at BigBasket counter, amount debited Rs 49000. Need reversal urgently Pls help",upi_payment_failed,upi_payment_failed,True
+"Cannot login to app, keeps saying session expired Also upi payment failed but amount deducted, ref no 3161703583. its been 7 days, still not reversed",account_access,account_access,True
+Settled status shownig in CIBIL instead of closed. I paid full amount Kindly do the needful.,credit_report_dispute,credit_report_dispute,True
+Processing fee deducted was higher than mentioned in key fact statement Worst experience!! Also payment stuck in pending status for 3 days. rs 199 sent to Myntra not received by them,emi_interest_query,emi_interest_query,True
+cashback kab aayega? 12 din ho gaye Pls help,refund_cashback,refund_cashback,True
+I did not do this transaction of Rs 1200. Someone hacked my account. Block it immediately Please resolve asap.,unauthorized_transaction,unauthorized_transaction,True
+"Order cancelled on petrol pump but refund not received after 2 days Also loan wal elog baar baar call karke dhamki de rahe hain, family ko bhi call kiya",unauthorized_transaction,loan_recovery_harassment,False
+bureau shows a loan i never took from your company. identity misuse? already raised ticket 3835131184 but no response.,credit_report_dispute,credit_report_dispute,True
+"cannot login to app, keeps saying session expired i am a loyal customer for 12 years. also cashback of rs 2500 promised on petrol pump payment not credited yet",account_access,refund_cashback,False
+"Canont login to app, keeps saying session expired Pls help",account_access,account_access,True
+"Returned the product to KSEB bill, refund status shows processed but no money Please resolve asap.",refund_cashback,refund_cashback,True
+How manyE MIs remaining? Need the repayment schedule for my loan I am a loyal customer for 12 years.,emi_interest_query,emi_interest_query,True
+Unknown device logged into my account and made 12 transactions. Need chargeback,unauthorized_transaction,unauthorized_transaction,True
+Cashback of Rs 49000 promised on Swiggy payment not credited yet Also processing fee deducted was higher than mentioned in key fact statement,refund_cashback,emi_interest_query,False
+Payment stuck in pending status for 5 days. Rs 5000 sent to local kirana not received by them Already raised ticket 7983348709 but no response.,upi_payment_failed,upi_payment_failed,True
